@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:54:43.725Z",
+  "updatedAt": "2026-12-01T12:54:56.662Z",
   "problems": [
     {
       "frontendId": "78",
@@ -263,7 +263,7 @@
           "filename": "0442-find-all-duplicates-in-an-array.java",
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java",
           "sha": "8615accd101d505f547d9053d8dae2cbb65023ed",
-          "lastSyncedAt": "2026-12-01T12:29:38.092Z"
+          "lastSyncedAt": "2026-12-01T12:54:56.662Z"
         }
       ]
     },
