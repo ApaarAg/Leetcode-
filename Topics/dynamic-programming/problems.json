@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T12:47:13.086Z",
+  "updatedAt": "2026-12-01T12:50:05.671Z",
   "problems": [
     {
       "frontendId": "22",
@@ -184,6 +184,26 @@
           "path": "0698-partition-to-k-equal-sum-subsets/0698-partition-to-k-equal-sum-subsets.java",
           "sha": "5fc2ec19fd6193982d4d30a3664dd9ee757fb10d",
           "lastSyncedAt": "2026-12-01T12:34:04.800Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "740",
+      "title": "Delete and Earn",
+      "slug": "delete-and-earn",
+      "problemName": "0740-delete-and-earn",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-and-earn/",
+      "folderPath": "0740-delete-and-earn/",
+      "readmePath": "0740-delete-and-earn/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0740-delete-and-earn.java",
+          "path": "0740-delete-and-earn/0740-delete-and-earn.java",
+          "sha": "246adf96e28a472263e3c064e7bc7e0a3aa41ef2",
+          "lastSyncedAt": "2026-12-01T12:50:05.671Z"
         }
       ]
     },
