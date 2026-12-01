@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-01T13:08:35.280Z",
+  "updatedAt": "2026-12-01T13:09:57.423Z",
   "problems": [
     {
       "frontendId": "22",
@@ -103,7 +103,7 @@
           "filename": "0301-remove-invalid-parentheses.java",
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.java",
           "sha": "5eb1dc4100a94b29cdb313d4222529735df178cb",
-          "lastSyncedAt": "2026-12-01T12:49:13.587Z"
+          "lastSyncedAt": "2026-12-01T13:09:57.423Z"
         }
       ]
     },
