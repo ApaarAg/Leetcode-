@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:17:42.327Z",
+  "updatedAt": "2026-12-01T13:17:57.171Z",
   "problems": [
     {
       "frontendId": "39",
@@ -484,6 +484,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "19b073a066c5df93cc50f4f1908a141dfb74b57a",
           "lastSyncedAt": "2026-12-01T13:01:39.327Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "463",
+      "title": "Island Perimeter",
+      "slug": "island-perimeter",
+      "problemName": "0463-island-perimeter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/island-perimeter/",
+      "folderPath": "0463-island-perimeter/",
+      "readmePath": "0463-island-perimeter/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0463-island-perimeter.java",
+          "path": "0463-island-perimeter/0463-island-perimeter.java",
+          "sha": "5f118bf2391b05195d75abb2c842c5b4acb3e3eb",
+          "lastSyncedAt": "2026-12-01T13:17:57.171Z"
         }
       ]
     },
