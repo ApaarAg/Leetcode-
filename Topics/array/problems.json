@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:44:38.542Z",
+  "updatedAt": "2026-12-01T12:44:50.794Z",
   "problems": [
     {
       "frontendId": "108",
@@ -364,6 +364,26 @@
           "path": "0735-asteroid-collision/0735-asteroid-collision.java",
           "sha": "396385e830cda45c80ac99aa512e5a27b6be68d7",
           "lastSyncedAt": "2026-12-01T12:41:53.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "752",
+      "title": "Open the Lock",
+      "slug": "open-the-lock",
+      "problemName": "0752-open-the-lock",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/open-the-lock/",
+      "folderPath": "0752-open-the-lock/",
+      "readmePath": "0752-open-the-lock/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0752-open-the-lock.java",
+          "path": "0752-open-the-lock/0752-open-the-lock.java",
+          "sha": "ea953778a9674ee5102e1a5a358d081caf58c3c5",
+          "lastSyncedAt": "2026-12-01T12:44:50.794Z"
         }
       ]
     },
