@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T13:05:56.891Z",
+  "updatedAt": "2026-12-01T13:06:16.767Z",
   "problems": [
     {
       "frontendId": "215",
@@ -203,7 +203,7 @@
           "filename": "1046-last-stone-weight.java",
           "path": "1046-last-stone-weight/1046-last-stone-weight.java",
           "sha": "840fe11f55736527c2fbcad72be39cbfecc0aebb",
-          "lastSyncedAt": "2026-12-01T12:44:29.530Z"
+          "lastSyncedAt": "2026-12-01T13:06:16.767Z"
         }
       ]
     },
