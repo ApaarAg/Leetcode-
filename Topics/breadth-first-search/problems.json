@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T12:33:07.361Z",
+  "updatedAt": "2026-12-01T12:37:05.535Z",
   "problems": [
     {
       "frontendId": "101",
@@ -164,6 +164,26 @@
           "path": "0721-accounts-merge/0721-accounts-merge.java",
           "sha": "1bc5ff246b7b2f01e7d11f6b02010423ff10387c",
           "lastSyncedAt": "2026-12-01T12:31:31.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "778",
+      "title": "Swim in Rising Water",
+      "slug": "swim-in-rising-water",
+      "problemName": "0778-swim-in-rising-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/",
+      "folderPath": "0778-swim-in-rising-water/",
+      "readmePath": "0778-swim-in-rising-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0778-swim-in-rising-water.java",
+          "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
+          "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
+          "lastSyncedAt": "2026-12-01T12:37:05.535Z"
         }
       ]
     },
