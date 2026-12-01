@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T13:23:37.065Z",
+  "updatedAt": "2026-12-01T13:24:37.737Z",
   "problems": [
     {
       "frontendId": "17",
@@ -44,6 +44,26 @@
           "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "8ecb9658d6bff3f82d67c841534860987303e704",
           "lastSyncedAt": "2026-12-01T13:23:37.065Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0202-happy-number.java",
+          "path": "0202-happy-number/0202-happy-number.java",
+          "sha": "56c4038a3bbf1378579b2188b0b5425d2e9af38f",
+          "lastSyncedAt": "2026-12-01T13:24:37.737Z"
         }
       ]
     },
