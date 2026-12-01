@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T12:48:48.331Z",
+  "updatedAt": "2026-12-01T12:48:56.892Z",
   "problems": [
     {
       "frontendId": "21",
@@ -24,6 +24,26 @@
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
           "sha": "5db842708ba656b630ed4ce50bb32ac901ad27e1",
           "lastSyncedAt": "2026-12-01T12:36:20.033Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "24",
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "problemName": "0024-swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+      "folderPath": "0024-swap-nodes-in-pairs/",
+      "readmePath": "0024-swap-nodes-in-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0024-swap-nodes-in-pairs.java",
+          "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
+          "sha": "a5206774ed0b5b107a0ab21ebb8f777c74c5b99a",
+          "lastSyncedAt": "2026-12-01T12:48:56.892Z"
         }
       ]
     },
