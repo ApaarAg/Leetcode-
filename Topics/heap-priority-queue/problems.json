@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T12:37:40.870Z",
+  "updatedAt": "2026-12-01T12:37:54.404Z",
   "problems": [
     {
       "frontendId": "778",
@@ -44,6 +44,26 @@
           "path": "0855-exam-room/0855-exam-room.java",
           "sha": "22733aabda4f7347b13cb77a2d53eed272d922a2",
           "lastSyncedAt": "2026-12-01T12:37:40.870Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1337",
+      "title": "The K Weakest Rows in a Matrix",
+      "slug": "the-k-weakest-rows-in-a-matrix",
+      "problemName": "1337-the-k-weakest-rows-in-a-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/",
+      "folderPath": "1337-the-k-weakest-rows-in-a-matrix/",
+      "readmePath": "1337-the-k-weakest-rows-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1337-the-k-weakest-rows-in-a-matrix.java",
+          "path": "1337-the-k-weakest-rows-in-a-matrix/1337-the-k-weakest-rows-in-a-matrix.java",
+          "sha": "695de2385d326d21b9629aad15a1cec6d3500cb2",
+          "lastSyncedAt": "2026-12-01T12:37:54.404Z"
         }
       ]
     }
