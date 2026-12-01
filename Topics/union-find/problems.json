@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-01T13:17:06.282Z",
+  "updatedAt": "2026-12-01T13:17:20.813Z",
   "problems": [
     {
       "frontendId": "130",
@@ -24,6 +24,26 @@
           "path": "0130-surrounded-regions/0130-surrounded-regions.java",
           "sha": "660835d983c0af0085fa987b28c4160d556a87af",
           "lastSyncedAt": "2026-12-01T13:16:25.815Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "547",
+      "title": "Number of Provinces",
+      "slug": "number-of-provinces",
+      "problemName": "0547-number-of-provinces",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-provinces/",
+      "folderPath": "0547-number-of-provinces/",
+      "readmePath": "0547-number-of-provinces/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0547-number-of-provinces.java",
+          "path": "0547-number-of-provinces/0547-number-of-provinces.java",
+          "sha": "c4488a8b891e7849ca79cebbacd382b37f404df6",
+          "lastSyncedAt": "2026-12-01T13:17:20.813Z"
         }
       ]
     },
