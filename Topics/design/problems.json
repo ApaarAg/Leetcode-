@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T12:39:38.148Z",
+  "updatedAt": "2026-12-01T12:41:12.564Z",
   "problems": [
     {
       "frontendId": "155",
@@ -44,6 +44,26 @@
           "path": "0855-exam-room/0855-exam-room.java",
           "sha": "22733aabda4f7347b13cb77a2d53eed272d922a2",
           "lastSyncedAt": "2026-12-01T12:37:40.870Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "901",
+      "title": "Online Stock Span",
+      "slug": "online-stock-span",
+      "problemName": "0901-online-stock-span",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+      "folderPath": "0901-online-stock-span/",
+      "readmePath": "0901-online-stock-span/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0901-online-stock-span.java",
+          "path": "0901-online-stock-span/0901-online-stock-span.java",
+          "sha": "4423a1e813945323f073438e160aba2bf62a7b0f",
+          "lastSyncedAt": "2026-12-01T12:41:12.564Z"
         }
       ]
     },
