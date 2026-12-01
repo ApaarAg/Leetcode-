@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T12:39:10.348Z",
+  "updatedAt": "2026-12-01T12:40:00.953Z",
   "problems": [
     {
       "frontendId": "222",
@@ -104,6 +104,26 @@
           "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
           "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
           "lastSyncedAt": "2026-12-01T12:39:10.348Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3882-minimum-xor-path-in-a-grid.java",
+          "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
+          "sha": "6f67ad554fb3b7d028fe0f4e07618c4c920ef444",
+          "lastSyncedAt": "2026-12-01T12:40:00.953Z"
         }
       ]
     }
