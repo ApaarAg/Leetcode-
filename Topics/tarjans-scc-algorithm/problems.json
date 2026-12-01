@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "tarjans-scc-algorithm",
+    "name": "Tarjan's SCC Algorithm",
+    "tagId": "122089"
+  },
+  "updatedAt": "2026-12-01T12:31:55.199Z",
+  "problems": [
+    {
+      "frontendId": "802",
+      "title": "Find Eventual Safe States",
+      "slug": "find-eventual-safe-states",
+      "problemName": "0802-find-eventual-safe-states",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
+      "folderPath": "0802-find-eventual-safe-states/",
+      "readmePath": "0802-find-eventual-safe-states/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0802-find-eventual-safe-states.java",
+          "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.java",
+          "sha": "cea9efb4c8c03a99cc70d89b6474a8a0758ec85d",
+          "lastSyncedAt": "2026-12-01T12:31:55.199Z"
+        }
+      ]
+    }
+  ]
+}
