@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T12:59:10.570Z",
+  "updatedAt": "2026-12-01T13:00:22.291Z",
   "problems": [
     {
       "frontendId": "167",
@@ -83,7 +83,7 @@
           "filename": "0778-swim-in-rising-water.java",
           "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
           "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
-          "lastSyncedAt": "2026-12-01T12:37:05.535Z"
+          "lastSyncedAt": "2026-12-01T13:00:22.291Z"
         }
       ]
     },
