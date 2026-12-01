@@ -5,7 +5,7 @@
     "name": "Data Stream",
     "tagId": "61063"
   },
-  "updatedAt": "2026-12-01T12:42:15.382Z",
+  "updatedAt": "2026-12-01T12:44:08.083Z",
   "problems": [
     {
       "frontendId": "295",
@@ -24,6 +24,26 @@
           "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.java",
           "sha": "196852078c7229448600221ae77b2d26cba0c8bf",
           "lastSyncedAt": "2026-12-01T12:42:15.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "703",
+      "title": "Kth Largest Element in a Stream",
+      "slug": "kth-largest-element-in-a-stream",
+      "problemName": "0703-kth-largest-element-in-a-stream",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+      "folderPath": "0703-kth-largest-element-in-a-stream/",
+      "readmePath": "0703-kth-largest-element-in-a-stream/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0703-kth-largest-element-in-a-stream.java",
+          "path": "0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.java",
+          "sha": "98d03199e604a807d77ce673ff86494345fef0e8",
+          "lastSyncedAt": "2026-12-01T12:44:08.083Z"
         }
       ]
     },
