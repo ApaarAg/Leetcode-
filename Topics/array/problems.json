@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:47:28.929Z",
+  "updatedAt": "2026-12-01T12:49:04.385Z",
   "problems": [
     {
       "frontendId": "78",
@@ -724,6 +724,26 @@
           "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
           "sha": "fd3e8e6a76cf552b1340e7697de05ab7638d0752",
           "lastSyncedAt": "2026-12-01T12:38:21.787Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3644",
+      "title": "Maximum K to Sort a Permutation",
+      "slug": "maximum-k-to-sort-a-permutation",
+      "problemName": "3644-maximum-k-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-k-to-sort-a-permutation/",
+      "folderPath": "3644-maximum-k-to-sort-a-permutation/",
+      "readmePath": "3644-maximum-k-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3644-maximum-k-to-sort-a-permutation.java",
+          "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
+          "sha": "4050ab9bb053c5eee8272882a10a3eed6e9c9bdc",
+          "lastSyncedAt": "2026-12-01T12:49:04.385Z"
         }
       ]
     },
