@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-12-01T12:29:18.989Z",
+  "problems": [
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "0350-intersection-of-two-arrays-ii/",
+      "readmePath": "0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0350-intersection-of-two-arrays-ii.java",
+          "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
+          "sha": "4b0c843e31880c0eef590ef9d70893e95ecdd100",
+          "lastSyncedAt": "2026-12-01T12:29:18.989Z"
+        }
+      ]
+    }
+  ]
+}
