@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T12:47:39.991Z",
+  "updatedAt": "2026-12-01T12:47:56.887Z",
   "problems": [
     {
       "frontendId": "98",
@@ -84,6 +84,26 @@
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "25b4abe3c8991d83267a07397479658897cd3d11",
           "lastSyncedAt": "2026-12-01T12:28:04.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "0112-path-sum/",
+      "readmePath": "0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0112-path-sum.java",
+          "path": "0112-path-sum/0112-path-sum.java",
+          "sha": "15313d42e01d6993427a2a473b4429d88fabbbc2",
+          "lastSyncedAt": "2026-12-01T12:47:56.887Z"
         }
       ]
     },
