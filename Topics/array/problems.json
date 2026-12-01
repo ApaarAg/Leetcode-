@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:14:00.390Z",
+  "updatedAt": "2026-12-01T13:14:21.594Z",
   "problems": [
     {
       "frontendId": "78",
@@ -164,6 +164,26 @@
           "path": "0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
           "sha": "970f6dc71fac323fb6f5b5ba37998be5eb59b312",
           "lastSyncedAt": "2026-12-01T13:05:45.401Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "216",
+      "title": "Combination Sum III",
+      "slug": "combination-sum-iii",
+      "problemName": "0216-combination-sum-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum-iii/",
+      "folderPath": "0216-combination-sum-iii/",
+      "readmePath": "0216-combination-sum-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0216-combination-sum-iii.java",
+          "path": "0216-combination-sum-iii/0216-combination-sum-iii.java",
+          "sha": "a6bc8eae535c2bc61a1fa78b29a32e7502a3e8e4",
+          "lastSyncedAt": "2026-12-01T13:14:21.594Z"
         }
       ]
     },
