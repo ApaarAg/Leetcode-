@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T12:31:02.395Z",
+  "updatedAt": "2026-12-01T12:34:04.800Z",
   "problems": [
     {
       "frontendId": "222",
@@ -24,6 +24,26 @@
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.java",
           "sha": "38073b9bc59fc7f162f8fe433af487ce95a3fe5b",
           "lastSyncedAt": "2026-12-01T12:31:02.395Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "698",
+      "title": "Partition to K Equal Sum Subsets",
+      "slug": "partition-to-k-equal-sum-subsets",
+      "problemName": "0698-partition-to-k-equal-sum-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets/",
+      "folderPath": "0698-partition-to-k-equal-sum-subsets/",
+      "readmePath": "0698-partition-to-k-equal-sum-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0698-partition-to-k-equal-sum-subsets.java",
+          "path": "0698-partition-to-k-equal-sum-subsets/0698-partition-to-k-equal-sum-subsets.java",
+          "sha": "5fc2ec19fd6193982d4d30a3664dd9ee757fb10d",
+          "lastSyncedAt": "2026-12-01T12:34:04.800Z"
         }
       ]
     }
