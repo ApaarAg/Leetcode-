@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-01T13:02:10.151Z",
+  "updatedAt": "2026-12-01T13:05:18.790Z",
   "problems": [
     {
       "frontendId": "108",
@@ -83,7 +83,7 @@
           "filename": "0973-k-closest-points-to-origin.java",
           "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.java",
           "sha": "95d94a67af382fe553eb6d6bfba2622c40fe8262",
-          "lastSyncedAt": "2026-12-01T12:43:24.225Z"
+          "lastSyncedAt": "2026-12-01T13:05:18.790Z"
         }
       ]
     },
