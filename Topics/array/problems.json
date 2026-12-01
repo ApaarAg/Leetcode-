@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:14:39.302Z",
+  "updatedAt": "2026-12-01T13:14:54.870Z",
   "problems": [
     {
       "frontendId": "51",
@@ -1004,6 +1004,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "5a3a700457a5a84c4d5a70fb6e1ccefa1a73b022",
           "lastSyncedAt": "2026-12-01T13:10:07.983Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2916",
+      "title": "Subarrays Distinct Element Sum of Squares II",
+      "slug": "subarrays-distinct-element-sum-of-squares-ii",
+      "problemName": "2916-subarrays-distinct-element-sum-of-squares-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/",
+      "folderPath": "2916-subarrays-distinct-element-sum-of-squares-ii/",
+      "readmePath": "2916-subarrays-distinct-element-sum-of-squares-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2916-subarrays-distinct-element-sum-of-squares-ii.java",
+          "path": "2916-subarrays-distinct-element-sum-of-squares-ii/2916-subarrays-distinct-element-sum-of-squares-ii.java",
+          "sha": "39b0b764769b706a3d75f155d3e764ca11e9d1ed",
+          "lastSyncedAt": "2026-12-01T13:14:54.870Z"
         }
       ]
     },
