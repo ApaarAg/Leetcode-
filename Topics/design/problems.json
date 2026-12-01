@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T12:44:08.083Z",
+  "updatedAt": "2026-12-01T12:45:45.822Z",
   "problems": [
     {
       "frontendId": "155",
@@ -64,6 +64,26 @@
           "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.java",
           "sha": "196852078c7229448600221ae77b2d26cba0c8bf",
           "lastSyncedAt": "2026-12-01T12:42:15.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "641",
+      "title": "Design Circular Deque",
+      "slug": "design-circular-deque",
+      "problemName": "0641-design-circular-deque",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-circular-deque/",
+      "folderPath": "0641-design-circular-deque/",
+      "readmePath": "0641-design-circular-deque/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0641-design-circular-deque.java",
+          "path": "0641-design-circular-deque/0641-design-circular-deque.java",
+          "sha": "9427fbb83bb4ae96906bd2d2fda396e14fccef89",
+          "lastSyncedAt": "2026-12-01T12:45:45.822Z"
         }
       ]
     },
