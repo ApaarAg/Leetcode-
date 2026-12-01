@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T13:24:37.737Z",
+  "updatedAt": "2026-12-01T13:24:53.709Z",
   "problems": [
     {
       "frontendId": "17",
@@ -104,6 +104,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
           "sha": "4b0c843e31880c0eef590ef9d70893e95ecdd100",
           "lastSyncedAt": "2026-12-01T12:54:43.725Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "380",
+      "title": "Insert Delete GetRandom O(1)",
+      "slug": "insert-delete-getrandom-o1",
+      "problemName": "0380-insert-delete-getrandom-o1",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+      "folderPath": "0380-insert-delete-getrandom-o1/",
+      "readmePath": "0380-insert-delete-getrandom-o1/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0380-insert-delete-getrandom-o1.java",
+          "path": "0380-insert-delete-getrandom-o1/0380-insert-delete-getrandom-o1.java",
+          "sha": "c9cbfd7fe86da39a6d7b533e428a67b8dff4f46f",
+          "lastSyncedAt": "2026-12-01T13:24:53.709Z"
         }
       ]
     },
