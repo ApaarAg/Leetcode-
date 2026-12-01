@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T12:39:48.514Z",
+  "updatedAt": "2026-12-01T12:40:31.657Z",
   "problems": [
     {
       "frontendId": "50",
@@ -144,6 +144,26 @@
           "path": "0509-fibonacci-number/0509-fibonacci-number.java",
           "sha": "cda6eb9c6e331f011f566aeb11dff762b99fb721",
           "lastSyncedAt": "2026-12-01T12:36:03.105Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "779",
+      "title": "K-th Symbol in Grammar",
+      "slug": "k-th-symbol-in-grammar",
+      "problemName": "0779-k-th-symbol-in-grammar",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-th-symbol-in-grammar/",
+      "folderPath": "0779-k-th-symbol-in-grammar/",
+      "readmePath": "0779-k-th-symbol-in-grammar/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0779-k-th-symbol-in-grammar.java",
+          "path": "0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
+          "sha": "0a70232a15b299a117ec636fb2427fa9338bbff0",
+          "lastSyncedAt": "2026-12-01T12:40:31.657Z"
         }
       ]
     },
