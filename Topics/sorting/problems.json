@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T12:59:51.337Z",
+  "updatedAt": "2026-12-01T13:01:04.151Z",
   "problems": [
     {
       "frontendId": "148",
@@ -283,7 +283,7 @@
           "filename": "1337-the-k-weakest-rows-in-a-matrix.java",
           "path": "1337-the-k-weakest-rows-in-a-matrix/1337-the-k-weakest-rows-in-a-matrix.java",
           "sha": "695de2385d326d21b9629aad15a1cec6d3500cb2",
-          "lastSyncedAt": "2026-12-01T12:37:54.404Z"
+          "lastSyncedAt": "2026-12-01T13:01:04.151Z"
         }
       ]
     },
