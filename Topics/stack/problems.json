@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T13:13:32.358Z",
+  "updatedAt": "2026-12-01T13:19:30.638Z",
   "problems": [
     {
       "frontendId": "150",
@@ -104,6 +104,26 @@
           "path": "0901-online-stock-span/0901-online-stock-span.java",
           "sha": "4423a1e813945323f073438e160aba2bf62a7b0f",
           "lastSyncedAt": "2026-12-01T13:03:45.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1541",
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "problemName": "1541-minimum-insertions-to-balance-a-parentheses-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/",
+      "folderPath": "1541-minimum-insertions-to-balance-a-parentheses-string/",
+      "readmePath": "1541-minimum-insertions-to-balance-a-parentheses-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1541-minimum-insertions-to-balance-a-parentheses-string.java",
+          "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.java",
+          "sha": "c5cf81c44b400abcfaccb6e1f2c6df896eeddf8d",
+          "lastSyncedAt": "2026-12-01T13:19:30.638Z"
         }
       ]
     },
