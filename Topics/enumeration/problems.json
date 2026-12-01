@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-01T12:49:26.423Z",
+  "updatedAt": "2026-12-01T12:49:51.699Z",
   "problems": [
     {
       "frontendId": "2778",
@@ -24,6 +24,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "5a3a700457a5a84c4d5a70fb6e1ccefa1a73b022",
           "lastSyncedAt": "2026-12-01T12:49:26.423Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "3886-sum-of-sortable-integers/",
+      "readmePath": "3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3886-sum-of-sortable-integers.java",
+          "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.java",
+          "sha": "bb53ec8ca5c7974f8f0fed7473c8fe70594293d1",
+          "lastSyncedAt": "2026-12-01T12:49:51.699Z"
         }
       ]
     }
