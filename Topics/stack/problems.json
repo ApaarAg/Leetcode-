@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T13:23:24.436Z",
+  "updatedAt": "2026-12-01T13:25:36.273Z",
   "problems": [
     {
       "frontendId": "32",
@@ -104,6 +104,26 @@
           "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "cbf9645fe3988feb038a4b56fc1ed0dd67a37eeb",
           "lastSyncedAt": "2026-12-01T13:22:57.065Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "445",
+      "title": "Add Two Numbers II",
+      "slug": "add-two-numbers-ii",
+      "problemName": "0445-add-two-numbers-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers-ii/",
+      "folderPath": "0445-add-two-numbers-ii/",
+      "readmePath": "0445-add-two-numbers-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0445-add-two-numbers-ii.java",
+          "path": "0445-add-two-numbers-ii/0445-add-two-numbers-ii.java",
+          "sha": "5b90fb16916f96b1d6150889c28fddd0452e0faf",
+          "lastSyncedAt": "2026-12-01T13:25:36.273Z"
         }
       ]
     },
