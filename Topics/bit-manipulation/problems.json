@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T12:34:26.529Z",
+  "updatedAt": "2026-12-01T12:35:03.063Z",
   "problems": [
     {
       "frontendId": "222",
@@ -24,6 +24,26 @@
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.java",
           "sha": "38073b9bc59fc7f162f8fe433af487ce95a3fe5b",
           "lastSyncedAt": "2026-12-01T12:31:02.395Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "397",
+      "title": "Integer Replacement",
+      "slug": "integer-replacement",
+      "problemName": "0397-integer-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-replacement/",
+      "folderPath": "0397-integer-replacement/",
+      "readmePath": "0397-integer-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0397-integer-replacement.java",
+          "path": "0397-integer-replacement/0397-integer-replacement.java",
+          "sha": "6eda1119a04c61db888ca1730d93fa2a0e913308",
+          "lastSyncedAt": "2026-12-01T12:35:03.063Z"
         }
       ]
     },
