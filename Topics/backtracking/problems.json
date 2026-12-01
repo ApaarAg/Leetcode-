@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-01T12:58:03.308Z",
+  "updatedAt": "2026-12-01T12:58:08.429Z",
   "problems": [
     {
       "frontendId": "22",
@@ -143,7 +143,7 @@
           "filename": "0698-partition-to-k-equal-sum-subsets.java",
           "path": "0698-partition-to-k-equal-sum-subsets/0698-partition-to-k-equal-sum-subsets.java",
           "sha": "5fc2ec19fd6193982d4d30a3664dd9ee757fb10d",
-          "lastSyncedAt": "2026-12-01T12:34:04.800Z"
+          "lastSyncedAt": "2026-12-01T12:58:08.429Z"
         }
       ]
     }
