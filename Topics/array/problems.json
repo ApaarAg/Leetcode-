@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:58:24.303Z",
+  "updatedAt": "2026-12-01T12:58:35.583Z",
   "problems": [
     {
       "frontendId": "78",
@@ -223,7 +223,7 @@
           "filename": "0368-largest-divisible-subset.java",
           "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.java",
           "sha": "4fa69ec84b22d9c7eb693a0439ee2969303e453c",
-          "lastSyncedAt": "2026-12-01T12:34:40.298Z"
+          "lastSyncedAt": "2026-12-01T12:58:35.583Z"
         }
       ]
     },
