@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-01T12:38:45.036Z",
+  "updatedAt": "2026-12-01T12:38:59.331Z",
   "problems": [
     {
       "frontendId": "207",
@@ -104,6 +104,26 @@
           "path": "2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
           "sha": "fb15e797123b015406c6a21a2bce524930862f1f",
           "lastSyncedAt": "2026-12-01T12:29:06.670Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3898",
+      "title": "Find the Degree of Each Vertex",
+      "slug": "find-the-degree-of-each-vertex",
+      "problemName": "3898-find-the-degree-of-each-vertex",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-degree-of-each-vertex/",
+      "folderPath": "3898-find-the-degree-of-each-vertex/",
+      "readmePath": "3898-find-the-degree-of-each-vertex/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3898-find-the-degree-of-each-vertex.java",
+          "path": "3898-find-the-degree-of-each-vertex/3898-find-the-degree-of-each-vertex.java",
+          "sha": "40e678df8197a758129143222fd0e7201b285484",
+          "lastSyncedAt": "2026-12-01T12:38:59.331Z"
         }
       ]
     },
