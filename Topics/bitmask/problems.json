@@ -5,8 +5,28 @@
     "name": "Bitmask",
     "tagId": "61078"
   },
-  "updatedAt": "2026-12-01T12:34:04.800Z",
+  "updatedAt": "2026-12-01T12:34:26.529Z",
   "problems": [
+    {
+      "frontendId": "473",
+      "title": "Matchsticks to Square",
+      "slug": "matchsticks-to-square",
+      "problemName": "0473-matchsticks-to-square",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/matchsticks-to-square/",
+      "folderPath": "0473-matchsticks-to-square/",
+      "readmePath": "0473-matchsticks-to-square/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0473-matchsticks-to-square.java",
+          "path": "0473-matchsticks-to-square/0473-matchsticks-to-square.java",
+          "sha": "0759ba2f2ab68e2a972fbfff8de9ce8195352861",
+          "lastSyncedAt": "2026-12-01T12:34:26.529Z"
+        }
+      ]
+    },
     {
       "frontendId": "698",
       "title": "Partition to K Equal Sum Subsets",
