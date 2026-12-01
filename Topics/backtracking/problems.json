@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-01T13:09:57.423Z",
+  "updatedAt": "2026-12-01T13:13:46.359Z",
   "problems": [
     {
       "frontendId": "22",
@@ -144,6 +144,26 @@
           "path": "0698-partition-to-k-equal-sum-subsets/0698-partition-to-k-equal-sum-subsets.java",
           "sha": "5fc2ec19fd6193982d4d30a3664dd9ee757fb10d",
           "lastSyncedAt": "2026-12-01T12:58:08.429Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "784",
+      "title": "Letter Case Permutation",
+      "slug": "letter-case-permutation",
+      "problemName": "0784-letter-case-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-case-permutation/",
+      "folderPath": "0784-letter-case-permutation/",
+      "readmePath": "0784-letter-case-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0784-letter-case-permutation.java",
+          "path": "0784-letter-case-permutation/0784-letter-case-permutation.java",
+          "sha": "f0b25d472327d404435cc1b90f6857aa691aab44",
+          "lastSyncedAt": "2026-12-01T13:13:46.359Z"
         }
       ]
     }
