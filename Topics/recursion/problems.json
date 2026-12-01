@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T12:40:31.657Z",
+  "updatedAt": "2026-12-01T12:40:42.512Z",
   "problems": [
     {
       "frontendId": "21",
@@ -44,6 +44,26 @@
           "path": "0050-powx-n/0050-powx-n.java",
           "sha": "9d6a402af2817de65d5d7ea0276e83e38270053b",
           "lastSyncedAt": "2026-12-01T12:36:49.248Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0342-power-of-four.java",
+          "path": "0342-power-of-four/0342-power-of-four.java",
+          "sha": "30be14c13ecf01137cbaf30c69b2c0bc7aa03d8f",
+          "lastSyncedAt": "2026-12-01T12:40:42.512Z"
         }
       ]
     },
