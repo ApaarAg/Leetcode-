@@ -5,7 +5,7 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-01T12:58:08.429Z",
+  "updatedAt": "2026-12-01T12:58:53.781Z",
   "problems": [
     {
       "frontendId": "397",
@@ -23,7 +23,7 @@
           "filename": "0397-integer-replacement.java",
           "path": "0397-integer-replacement/0397-integer-replacement.java",
           "sha": "6eda1119a04c61db888ca1730d93fa2a0e913308",
-          "lastSyncedAt": "2026-12-01T12:35:03.063Z"
+          "lastSyncedAt": "2026-12-01T12:58:53.781Z"
         }
       ]
     },
