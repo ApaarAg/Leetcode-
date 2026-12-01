@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T13:21:14.167Z",
+  "updatedAt": "2026-12-01T13:22:37.713Z",
   "problems": [
     {
       "frontendId": "19",
@@ -164,6 +164,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "9e7ccf16793c617ddb6b0757f3b3be98c66145f7",
           "lastSyncedAt": "2026-12-01T12:59:02.782Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "problemName": "0658-find-k-closest-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+      "folderPath": "0658-find-k-closest-elements/",
+      "readmePath": "0658-find-k-closest-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0658-find-k-closest-elements.java",
+          "path": "0658-find-k-closest-elements/0658-find-k-closest-elements.java",
+          "sha": "656e1a10f8fcdd368a2f3d2175e95b26c5080d9a",
+          "lastSyncedAt": "2026-12-01T13:22:37.713Z"
         }
       ]
     },
