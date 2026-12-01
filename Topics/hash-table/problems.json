@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T13:06:32.625Z",
+  "updatedAt": "2026-12-01T13:10:30.800Z",
   "problems": [
     {
       "frontendId": "219",
@@ -163,7 +163,7 @@
           "filename": "0740-delete-and-earn.java",
           "path": "0740-delete-and-earn/0740-delete-and-earn.java",
           "sha": "246adf96e28a472263e3c064e7bc7e0a3aa41ef2",
-          "lastSyncedAt": "2026-12-01T12:50:05.671Z"
+          "lastSyncedAt": "2026-12-01T13:10:30.800Z"
         }
       ]
     },
