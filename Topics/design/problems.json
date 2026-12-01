@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T12:42:05.267Z",
+  "updatedAt": "2026-12-01T12:42:15.382Z",
   "problems": [
     {
       "frontendId": "155",
@@ -44,6 +44,26 @@
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "6060f8a2108c8860126e4a080beeb288b3df4813",
           "lastSyncedAt": "2026-12-01T12:42:05.267Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "295",
+      "title": "Find Median from Data Stream",
+      "slug": "find-median-from-data-stream",
+      "problemName": "0295-find-median-from-data-stream",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
+      "folderPath": "0295-find-median-from-data-stream/",
+      "readmePath": "0295-find-median-from-data-stream/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0295-find-median-from-data-stream.java",
+          "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.java",
+          "sha": "196852078c7229448600221ae77b2d26cba0c8bf",
+          "lastSyncedAt": "2026-12-01T12:42:15.382Z"
         }
       ]
     },
