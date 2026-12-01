@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T12:36:03.105Z",
+  "updatedAt": "2026-12-01T12:40:00.953Z",
   "problems": [
     {
       "frontendId": "368",
@@ -164,6 +164,26 @@
           "path": "0808-soup-servings/0808-soup-servings.java",
           "sha": "e1db7998140bbabe3f3a30e128870ad3baee4116",
           "lastSyncedAt": "2026-12-01T12:35:39.889Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3882-minimum-xor-path-in-a-grid.java",
+          "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
+          "sha": "6f67ad554fb3b7d028fe0f4e07618c4c920ef444",
+          "lastSyncedAt": "2026-12-01T12:40:00.953Z"
         }
       ]
     }
