@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T13:18:09.100Z",
+  "updatedAt": "2026-12-01T13:19:03.347Z",
   "problems": [
     {
       "frontendId": "79",
@@ -544,6 +544,26 @@
           "path": "1020-number-of-enclaves/1020-number-of-enclaves.java",
           "sha": "4137a11fc064068c972d3cd2701f9f81cfc1c6de",
           "lastSyncedAt": "2026-12-01T13:17:06.282Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1971",
+      "title": "Find if Path Exists in Graph",
+      "slug": "find-if-path-exists-in-graph",
+      "problemName": "1971-find-if-path-exists-in-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+      "folderPath": "1971-find-if-path-exists-in-graph/",
+      "readmePath": "1971-find-if-path-exists-in-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1971-find-if-path-exists-in-graph.java",
+          "path": "1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph.java",
+          "sha": "15f1209dcdd5b63c02ed61e0d81804ab58a4a37d",
+          "lastSyncedAt": "2026-12-01T13:19:03.347Z"
         }
       ]
     },
