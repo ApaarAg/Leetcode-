@@ -5,7 +5,7 @@
     "name": "Kosaraju's Algorithm",
     "tagId": "79138"
   },
-  "updatedAt": "2026-12-01T12:31:55.199Z",
+  "updatedAt": "2026-12-01T12:56:34.695Z",
   "problems": [
     {
       "frontendId": "802",
@@ -23,7 +23,7 @@
           "filename": "0802-find-eventual-safe-states.java",
           "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.java",
           "sha": "cea9efb4c8c03a99cc70d89b6474a8a0758ec85d",
-          "lastSyncedAt": "2026-12-01T12:31:55.199Z"
+          "lastSyncedAt": "2026-12-01T12:56:34.695Z"
         }
       ]
     }
