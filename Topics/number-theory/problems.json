@@ -5,8 +5,28 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-01T12:27:17.276Z",
+  "updatedAt": "2026-12-01T12:35:52.086Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "0258-add-digits/0258-add-digits.java",
+          "sha": "daf6e6b9036c204c3b7adde63648e85ae0cb756b",
+          "lastSyncedAt": "2026-12-01T12:35:52.086Z"
+        }
+      ]
+    },
     {
       "frontendId": "1201",
       "title": "Ugly Number III",
