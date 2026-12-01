@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T13:10:45.654Z",
+  "updatedAt": "2026-12-01T13:10:50.945Z",
   "problems": [
     {
       "frontendId": "22",
@@ -264,6 +264,26 @@
           "path": "0808-soup-servings/0808-soup-servings.java",
           "sha": "e1db7998140bbabe3f3a30e128870ad3baee4116",
           "lastSyncedAt": "2026-12-01T12:59:21.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1137",
+      "title": "N-th Tribonacci Number",
+      "slug": "n-th-tribonacci-number",
+      "problemName": "1137-n-th-tribonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-th-tribonacci-number/",
+      "folderPath": "1137-n-th-tribonacci-number/",
+      "readmePath": "1137-n-th-tribonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1137-n-th-tribonacci-number.java",
+          "path": "1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.java",
+          "sha": "a3bc82e00b544e2aa2c70706c6efd67d64667061",
+          "lastSyncedAt": "2026-12-01T13:10:50.945Z"
         }
       ]
     },
