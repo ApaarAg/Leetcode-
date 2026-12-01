@@ -5,8 +5,28 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2026-12-01T12:59:51.337Z",
+  "updatedAt": "2026-12-01T13:20:06.365Z",
   "problems": [
+    {
+      "frontendId": "23",
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "problemName": "0023-merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "folderPath": "0023-merge-k-sorted-lists/",
+      "readmePath": "0023-merge-k-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0023-merge-k-sorted-lists.java",
+          "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
+          "sha": "65a43eadbd0eedb557fafca839a412c5dbdfba80",
+          "lastSyncedAt": "2026-12-01T13:20:06.365Z"
+        }
+      ]
+    },
     {
       "frontendId": "148",
       "title": "Sort List",
