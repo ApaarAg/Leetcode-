@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T13:10:41.129Z",
+  "updatedAt": "2026-12-01T13:10:45.654Z",
   "problems": [
     {
       "frontendId": "22",
@@ -43,7 +43,7 @@
           "filename": "0198-house-robber.java",
           "path": "0198-house-robber/0198-house-robber.java",
           "sha": "0976f497118a7965df410a723927e42a8d17789b",
-          "lastSyncedAt": "2026-12-01T12:50:27.138Z"
+          "lastSyncedAt": "2026-12-01T13:10:45.654Z"
         }
       ]
     },
