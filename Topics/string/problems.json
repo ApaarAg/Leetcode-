@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T12:39:10.348Z",
+  "updatedAt": "2026-12-01T12:40:59.756Z",
   "problems": [
     {
       "frontendId": "212",
@@ -64,6 +64,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "9e7ccf16793c617ddb6b0757f3b3be98c66145f7",
           "lastSyncedAt": "2026-12-01T12:35:16.886Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "649",
+      "title": "Dota2 Senate",
+      "slug": "dota2-senate",
+      "problemName": "0649-dota2-senate",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/dota2-senate/",
+      "folderPath": "0649-dota2-senate/",
+      "readmePath": "0649-dota2-senate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0649-dota2-senate.java",
+          "path": "0649-dota2-senate/0649-dota2-senate.java",
+          "sha": "2cc6dcbd1640703ddc6e9d3dc84f7ae0aede6068",
+          "lastSyncedAt": "2026-12-01T12:40:59.756Z"
         }
       ]
     },
