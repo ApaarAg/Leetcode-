@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T12:34:40.298Z",
+  "updatedAt": "2026-12-01T12:34:53.565Z",
   "problems": [
     {
       "frontendId": "368",
@@ -24,6 +24,26 @@
           "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.java",
           "sha": "4fa69ec84b22d9c7eb693a0439ee2969303e453c",
           "lastSyncedAt": "2026-12-01T12:34:40.298Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "396",
+      "title": "Rotate Function",
+      "slug": "rotate-function",
+      "problemName": "0396-rotate-function",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-function/",
+      "folderPath": "0396-rotate-function/",
+      "readmePath": "0396-rotate-function/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0396-rotate-function.java",
+          "path": "0396-rotate-function/0396-rotate-function.java",
+          "sha": "8e18256171159987c358666cc3273e80a6b18299",
+          "lastSyncedAt": "2026-12-01T12:34:53.565Z"
         }
       ]
     },
