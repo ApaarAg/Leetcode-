@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T12:34:53.565Z",
+  "updatedAt": "2026-12-01T12:35:39.889Z",
   "problems": [
     {
       "frontendId": "368",
@@ -44,6 +44,26 @@
           "path": "0396-rotate-function/0396-rotate-function.java",
           "sha": "8e18256171159987c358666cc3273e80a6b18299",
           "lastSyncedAt": "2026-12-01T12:34:53.565Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "808",
+      "title": "Soup Servings",
+      "slug": "soup-servings",
+      "problemName": "0808-soup-servings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/soup-servings/",
+      "folderPath": "0808-soup-servings/",
+      "readmePath": "0808-soup-servings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0808-soup-servings.java",
+          "path": "0808-soup-servings/0808-soup-servings.java",
+          "sha": "e1db7998140bbabe3f3a30e128870ad3baee4116",
+          "lastSyncedAt": "2026-12-01T12:35:39.889Z"
         }
       ]
     },
