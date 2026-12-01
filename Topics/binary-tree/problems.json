@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T12:55:58.372Z",
+  "updatedAt": "2026-12-01T12:57:29.755Z",
   "problems": [
     {
       "frontendId": "98",
@@ -63,7 +63,7 @@
           "filename": "0101-symmetric-tree.java",
           "path": "0101-symmetric-tree/0101-symmetric-tree.java",
           "sha": "749fbb9405aadfdc4f504c35cbb007a3070f0cf3",
-          "lastSyncedAt": "2026-12-01T12:33:07.361Z"
+          "lastSyncedAt": "2026-12-01T12:57:29.755Z"
         }
       ]
     },
