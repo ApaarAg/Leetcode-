@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T13:20:06.365Z",
+  "updatedAt": "2026-12-01T13:22:37.713Z",
   "problems": [
     {
       "frontendId": "23",
@@ -144,6 +144,26 @@
           "path": "0621-task-scheduler/0621-task-scheduler.java",
           "sha": "801c396df61d0c98d4d13eed48f784dc968a9123",
           "lastSyncedAt": "2026-12-01T13:04:46.938Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "problemName": "0658-find-k-closest-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+      "folderPath": "0658-find-k-closest-elements/",
+      "readmePath": "0658-find-k-closest-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0658-find-k-closest-elements.java",
+          "path": "0658-find-k-closest-elements/0658-find-k-closest-elements.java",
+          "sha": "656e1a10f8fcdd368a2f3d2175e95b26c5080d9a",
+          "lastSyncedAt": "2026-12-01T13:22:37.713Z"
         }
       ]
     },
