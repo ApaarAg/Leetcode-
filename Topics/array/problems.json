@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:09:48.924Z",
+  "updatedAt": "2026-12-01T13:10:07.983Z",
   "problems": [
     {
       "frontendId": "78",
@@ -803,7 +803,7 @@
           "filename": "2778-sum-of-squares-of-special-elements.java",
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "5a3a700457a5a84c4d5a70fb6e1ccefa1a73b022",
-          "lastSyncedAt": "2026-12-01T12:49:26.423Z"
+          "lastSyncedAt": "2026-12-01T13:10:07.983Z"
         }
       ]
     },
