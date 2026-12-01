@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:49:51.699Z",
+  "updatedAt": "2026-12-01T12:50:05.671Z",
   "problems": [
     {
       "frontendId": "78",
@@ -444,6 +444,26 @@
           "path": "0735-asteroid-collision/0735-asteroid-collision.java",
           "sha": "396385e830cda45c80ac99aa512e5a27b6be68d7",
           "lastSyncedAt": "2026-12-01T12:41:53.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "740",
+      "title": "Delete and Earn",
+      "slug": "delete-and-earn",
+      "problemName": "0740-delete-and-earn",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-and-earn/",
+      "folderPath": "0740-delete-and-earn/",
+      "readmePath": "0740-delete-and-earn/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0740-delete-and-earn.java",
+          "path": "0740-delete-and-earn/0740-delete-and-earn.java",
+          "sha": "246adf96e28a472263e3c064e7bc7e0a3aa41ef2",
+          "lastSyncedAt": "2026-12-01T12:50:05.671Z"
         }
       ]
     },
