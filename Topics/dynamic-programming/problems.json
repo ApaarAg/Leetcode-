@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T12:40:00.953Z",
+  "updatedAt": "2026-12-01T12:45:32.295Z",
   "problems": [
     {
       "frontendId": "368",
@@ -124,6 +124,26 @@
           "path": "0509-fibonacci-number/0509-fibonacci-number.java",
           "sha": "cda6eb9c6e331f011f566aeb11dff762b99fb721",
           "lastSyncedAt": "2026-12-01T12:36:03.105Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "542",
+      "title": "01 Matrix",
+      "slug": "01-matrix",
+      "problemName": "0542-01-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/01-matrix/",
+      "folderPath": "0542-01-matrix/",
+      "readmePath": "0542-01-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0542-01-matrix.java",
+          "path": "0542-01-matrix/0542-01-matrix.java",
+          "sha": "f0c4fc2dcafd4ee8fa129a06a2b71d2bc799f94a",
+          "lastSyncedAt": "2026-12-01T12:45:32.295Z"
         }
       ]
     },
