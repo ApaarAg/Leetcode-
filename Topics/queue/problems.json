@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-01T13:08:06.525Z",
+  "updatedAt": "2026-12-01T13:12:49.967Z",
   "problems": [
     {
       "frontendId": "225",
@@ -24,6 +24,26 @@
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "6060f8a2108c8860126e4a080beeb288b3df4813",
           "lastSyncedAt": "2026-12-01T13:04:21.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "239",
+      "title": "Sliding Window Maximum",
+      "slug": "sliding-window-maximum",
+      "problemName": "0239-sliding-window-maximum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/",
+      "folderPath": "0239-sliding-window-maximum/",
+      "readmePath": "0239-sliding-window-maximum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0239-sliding-window-maximum.java",
+          "path": "0239-sliding-window-maximum/0239-sliding-window-maximum.java",
+          "sha": "1b3ac59fde6c8d9bb379071bd72b7fca7ee2fcfb",
+          "lastSyncedAt": "2026-12-01T13:12:49.967Z"
         }
       ]
     },
