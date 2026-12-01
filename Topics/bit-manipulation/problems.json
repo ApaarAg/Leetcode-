@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T13:02:56.465Z",
+  "updatedAt": "2026-12-01T13:03:17.679Z",
   "problems": [
     {
       "frontendId": "78",
@@ -143,7 +143,7 @@
           "filename": "0779-k-th-symbol-in-grammar.java",
           "path": "0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
           "sha": "0a70232a15b299a117ec636fb2427fa9338bbff0",
-          "lastSyncedAt": "2026-12-01T12:40:31.657Z"
+          "lastSyncedAt": "2026-12-01T13:03:17.679Z"
         }
       ]
     },
