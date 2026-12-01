@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T13:09:48.924Z",
+  "updatedAt": "2026-12-01T13:13:46.359Z",
   "problems": [
     {
       "frontendId": "78",
@@ -144,6 +144,26 @@
           "path": "0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
           "sha": "0a70232a15b299a117ec636fb2427fa9338bbff0",
           "lastSyncedAt": "2026-12-01T13:03:17.679Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "784",
+      "title": "Letter Case Permutation",
+      "slug": "letter-case-permutation",
+      "problemName": "0784-letter-case-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-case-permutation/",
+      "folderPath": "0784-letter-case-permutation/",
+      "readmePath": "0784-letter-case-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0784-letter-case-permutation.java",
+          "path": "0784-letter-case-permutation/0784-letter-case-permutation.java",
+          "sha": "f0b25d472327d404435cc1b90f6857aa691aab44",
+          "lastSyncedAt": "2026-12-01T13:13:46.359Z"
         }
       ]
     },
