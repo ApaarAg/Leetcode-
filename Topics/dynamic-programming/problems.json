@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T12:50:18.256Z",
+  "updatedAt": "2026-12-01T12:50:27.138Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "0022-generate-parentheses/0022-generate-parentheses.java",
           "sha": "da2a2742c5b97d828ba1fcf3d1a097f59c3176d2",
           "lastSyncedAt": "2026-12-01T12:47:13.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "198",
+      "title": "House Robber",
+      "slug": "house-robber",
+      "problemName": "0198-house-robber",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/house-robber/",
+      "folderPath": "0198-house-robber/",
+      "readmePath": "0198-house-robber/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0198-house-robber.java",
+          "path": "0198-house-robber/0198-house-robber.java",
+          "sha": "0976f497118a7965df410a723927e42a8d17789b",
+          "lastSyncedAt": "2026-12-01T12:50:27.138Z"
         }
       ]
     },
