@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T13:20:34.019Z",
+  "updatedAt": "2026-12-01T13:20:42.188Z",
   "problems": [
     {
       "frontendId": "19",
@@ -124,6 +124,26 @@
           "path": "0148-sort-list/0148-sort-list.java",
           "sha": "495a2b8468df29015804959d14ddb25d1ad0ff77",
           "lastSyncedAt": "2026-12-01T12:59:51.337Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "203",
+      "title": "Remove Linked List Elements",
+      "slug": "remove-linked-list-elements",
+      "problemName": "0203-remove-linked-list-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-linked-list-elements/",
+      "folderPath": "0203-remove-linked-list-elements/",
+      "readmePath": "0203-remove-linked-list-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0203-remove-linked-list-elements.java",
+          "path": "0203-remove-linked-list-elements/0203-remove-linked-list-elements.java",
+          "sha": "6841b98545b88e5b830ec1c3c91e7144028b15ca",
+          "lastSyncedAt": "2026-12-01T13:20:42.188Z"
         }
       ]
     },
