@@ -5,7 +5,7 @@
     "name": "Binary Lifting",
     "tagId": "68207"
   },
-  "updatedAt": "2026-12-01T12:45:09.264Z",
+  "updatedAt": "2026-12-01T13:06:48.713Z",
   "problems": [
     {
       "frontendId": "236",
@@ -23,7 +23,7 @@
           "filename": "0236-lowest-common-ancestor-of-a-binary-tree.java",
           "path": "0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.java",
           "sha": "b59f95f5a6cf3e9878b9669fbe7e637502d648cb",
-          "lastSyncedAt": "2026-12-01T12:45:09.264Z"
+          "lastSyncedAt": "2026-12-01T13:06:48.713Z"
         }
       ]
     }
