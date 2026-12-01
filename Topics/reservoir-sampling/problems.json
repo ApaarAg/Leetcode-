@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "reservoir-sampling",
+    "name": "Reservoir Sampling",
+    "tagId": "36"
+  },
+  "updatedAt": "2026-12-01T13:23:54.225Z",
+  "problems": [
+    {
+      "frontendId": "382",
+      "title": "Linked List Random Node",
+      "slug": "linked-list-random-node",
+      "problemName": "0382-linked-list-random-node",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-random-node/",
+      "folderPath": "0382-linked-list-random-node/",
+      "readmePath": "0382-linked-list-random-node/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0382-linked-list-random-node.java",
+          "path": "0382-linked-list-random-node/0382-linked-list-random-node.java",
+          "sha": "c5074e55cea73a6498a9f4ca329cb09ba1dd081d",
+          "lastSyncedAt": "2026-12-01T13:23:54.225Z"
+        }
+      ]
+    }
+  ]
+}
