@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-01T12:31:31.336Z",
+  "updatedAt": "2026-12-01T12:32:19.865Z",
   "problems": [
     {
       "frontendId": "721",
@@ -24,6 +24,26 @@
           "path": "0721-accounts-merge/0721-accounts-merge.java",
           "sha": "1bc5ff246b7b2f01e7d11f6b02010423ff10387c",
           "lastSyncedAt": "2026-12-01T12:31:31.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "785",
+      "title": "Is Graph Bipartite?",
+      "slug": "is-graph-bipartite",
+      "problemName": "0785-is-graph-bipartite",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/is-graph-bipartite/",
+      "folderPath": "0785-is-graph-bipartite/",
+      "readmePath": "0785-is-graph-bipartite/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0785-is-graph-bipartite.java",
+          "path": "0785-is-graph-bipartite/0785-is-graph-bipartite.java",
+          "sha": "db9d4743ab9b6b82ce29dfe4e74a52d1f6b39d52",
+          "lastSyncedAt": "2026-12-01T12:32:19.865Z"
         }
       ]
     },
