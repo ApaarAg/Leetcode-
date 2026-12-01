@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T12:37:54.404Z",
+  "updatedAt": "2026-12-01T12:38:11.180Z",
   "problems": [
     {
       "frontendId": "778",
@@ -64,6 +64,26 @@
           "path": "1337-the-k-weakest-rows-in-a-matrix/1337-the-k-weakest-rows-in-a-matrix.java",
           "sha": "695de2385d326d21b9629aad15a1cec6d3500cb2",
           "lastSyncedAt": "2026-12-01T12:37:54.404Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1405",
+      "title": "Longest Happy String",
+      "slug": "longest-happy-string",
+      "problemName": "1405-longest-happy-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-happy-string/",
+      "folderPath": "1405-longest-happy-string/",
+      "readmePath": "1405-longest-happy-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1405-longest-happy-string.java",
+          "path": "1405-longest-happy-string/1405-longest-happy-string.java",
+          "sha": "1daecf84d95f4acc45bab7e96553395456777ce7",
+          "lastSyncedAt": "2026-12-01T12:38:11.180Z"
         }
       ]
     }
