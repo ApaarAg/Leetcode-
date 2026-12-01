@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:42:42.734Z",
+  "updatedAt": "2026-12-01T12:43:24.225Z",
   "problems": [
     {
       "frontendId": "108",
@@ -364,6 +364,26 @@
           "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
           "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
           "lastSyncedAt": "2026-12-01T12:37:05.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "0973-k-closest-points-to-origin/",
+      "readmePath": "0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0973-k-closest-points-to-origin.java",
+          "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.java",
+          "sha": "95d94a67af382fe553eb6d6bfba2622c40fe8262",
+          "lastSyncedAt": "2026-12-01T12:43:24.225Z"
         }
       ]
     },
