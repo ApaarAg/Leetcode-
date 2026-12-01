@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T13:19:54.812Z",
+  "updatedAt": "2026-12-01T13:21:23.642Z",
   "problems": [
     {
       "frontendId": "17",
@@ -264,6 +264,26 @@
           "path": "0784-letter-case-permutation/0784-letter-case-permutation.java",
           "sha": "f0b25d472327d404435cc1b90f6857aa691aab44",
           "lastSyncedAt": "2026-12-01T13:13:46.359Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0856-score-of-parentheses.java",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.java",
+          "sha": "ce1bc336d04e8c7317edb24966b0bb48efbae161",
+          "lastSyncedAt": "2026-12-01T13:21:23.642Z"
         }
       ]
     },
