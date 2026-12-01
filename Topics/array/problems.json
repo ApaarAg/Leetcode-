@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:20:52.000Z",
+  "updatedAt": "2026-12-01T13:22:37.713Z",
   "problems": [
     {
       "frontendId": "39",
@@ -664,6 +664,26 @@
           "path": "0641-design-circular-deque/0641-design-circular-deque.java",
           "sha": "9427fbb83bb4ae96906bd2d2fda396e14fccef89",
           "lastSyncedAt": "2026-12-01T13:07:15.430Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "problemName": "0658-find-k-closest-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+      "folderPath": "0658-find-k-closest-elements/",
+      "readmePath": "0658-find-k-closest-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0658-find-k-closest-elements.java",
+          "path": "0658-find-k-closest-elements/0658-find-k-closest-elements.java",
+          "sha": "656e1a10f8fcdd368a2f3d2175e95b26c5080d9a",
+          "lastSyncedAt": "2026-12-01T13:22:37.713Z"
         }
       ]
     },
