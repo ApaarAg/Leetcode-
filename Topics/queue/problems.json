@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-01T12:42:05.267Z",
+  "updatedAt": "2026-12-01T12:45:45.822Z",
   "problems": [
     {
       "frontendId": "225",
@@ -24,6 +24,26 @@
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "6060f8a2108c8860126e4a080beeb288b3df4813",
           "lastSyncedAt": "2026-12-01T12:42:05.267Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "641",
+      "title": "Design Circular Deque",
+      "slug": "design-circular-deque",
+      "problemName": "0641-design-circular-deque",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-circular-deque/",
+      "folderPath": "0641-design-circular-deque/",
+      "readmePath": "0641-design-circular-deque/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0641-design-circular-deque.java",
+          "path": "0641-design-circular-deque/0641-design-circular-deque.java",
+          "sha": "9427fbb83bb4ae96906bd2d2fda396e14fccef89",
+          "lastSyncedAt": "2026-12-01T12:45:45.822Z"
         }
       ]
     },
