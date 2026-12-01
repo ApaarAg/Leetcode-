@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-01T13:01:48.671Z",
+  "updatedAt": "2026-12-01T13:02:00.958Z",
   "problems": [
     {
       "frontendId": "207",
@@ -123,7 +123,7 @@
           "filename": "3898-find-the-degree-of-each-vertex.java",
           "path": "3898-find-the-degree-of-each-vertex/3898-find-the-degree-of-each-vertex.java",
           "sha": "40e678df8197a758129143222fd0e7201b285484",
-          "lastSyncedAt": "2026-12-01T12:38:59.331Z"
+          "lastSyncedAt": "2026-12-01T13:02:00.958Z"
         }
       ]
     },
