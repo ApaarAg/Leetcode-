@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T13:03:26.180Z",
+  "updatedAt": "2026-12-01T13:03:33.294Z",
   "problems": [
     {
       "frontendId": "21",
@@ -103,7 +103,7 @@
           "filename": "0326-power-of-three.java",
           "path": "0326-power-of-three/0326-power-of-three.java",
           "sha": "5ad0b96ca0f316bd96fc88fcfe960c4b65b71fed",
-          "lastSyncedAt": "2026-12-01T12:40:52.233Z"
+          "lastSyncedAt": "2026-12-01T13:03:33.294Z"
         }
       ]
     },
