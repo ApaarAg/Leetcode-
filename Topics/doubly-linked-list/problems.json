@@ -5,7 +5,7 @@
     "name": "Doubly-Linked List",
     "tagId": "61058"
   },
-  "updatedAt": "2026-12-01T12:45:59.349Z",
+  "updatedAt": "2026-12-01T13:07:29.306Z",
   "problems": [
     {
       "frontendId": "1670",
@@ -23,7 +23,7 @@
           "filename": "1670-design-front-middle-back-queue.java",
           "path": "1670-design-front-middle-back-queue/1670-design-front-middle-back-queue.java",
           "sha": "b4926a14da248d80daa46592f6ce9a9a78495187",
-          "lastSyncedAt": "2026-12-01T12:45:59.349Z"
+          "lastSyncedAt": "2026-12-01T13:07:29.306Z"
         }
       ]
     }
