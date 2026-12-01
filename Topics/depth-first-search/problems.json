@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T13:17:20.813Z",
+  "updatedAt": "2026-12-01T13:17:32.892Z",
   "problems": [
     {
       "frontendId": "79",
@@ -424,6 +424,26 @@
           "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.java",
           "sha": "cea9efb4c8c03a99cc70d89b6474a8a0758ec85d",
           "lastSyncedAt": "2026-12-01T12:56:34.695Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "841",
+      "title": "Keys and Rooms",
+      "slug": "keys-and-rooms",
+      "problemName": "0841-keys-and-rooms",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/keys-and-rooms/",
+      "folderPath": "0841-keys-and-rooms/",
+      "readmePath": "0841-keys-and-rooms/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0841-keys-and-rooms.java",
+          "path": "0841-keys-and-rooms/0841-keys-and-rooms.java",
+          "sha": "e2071df6fd01a1983a5f19366c410481d1c946d5",
+          "lastSyncedAt": "2026-12-01T13:17:32.892Z"
         }
       ]
     },
