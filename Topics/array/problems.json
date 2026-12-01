@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:50:05.671Z",
+  "updatedAt": "2026-12-01T12:50:18.256Z",
   "problems": [
     {
       "frontendId": "78",
@@ -104,6 +104,26 @@
           "path": "0212-word-search-ii/0212-word-search-ii.java",
           "sha": "f1e4047702ced3e754106a1bb565c3c3e01ec092",
           "lastSyncedAt": "2026-12-01T12:33:32.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "213",
+      "title": "House Robber II",
+      "slug": "house-robber-ii",
+      "problemName": "0213-house-robber-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/house-robber-ii/",
+      "folderPath": "0213-house-robber-ii/",
+      "readmePath": "0213-house-robber-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0213-house-robber-ii.java",
+          "path": "0213-house-robber-ii/0213-house-robber-ii.java",
+          "sha": "1d18b65e1a25a6f867b75db76945cd744f42fc9f",
+          "lastSyncedAt": "2026-12-01T12:50:18.256Z"
         }
       ]
     },
