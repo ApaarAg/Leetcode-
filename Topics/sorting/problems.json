@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T13:10:20.129Z",
+  "updatedAt": "2026-12-01T13:11:26.908Z",
   "problems": [
     {
       "frontendId": "148",
@@ -344,6 +344,26 @@
           "path": "1834-single-threaded-cpu/1834-single-threaded-cpu.java",
           "sha": "62505ed6bf80d0275acdbe7b2217de14c17aef1b",
           "lastSyncedAt": "2026-12-01T13:04:38.969Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "2089-find-target-indices-after-sorting-array/",
+      "readmePath": "2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2089-find-target-indices-after-sorting-array.java",
+          "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
+          "sha": "0f1f48c42d31bbceff6ab78bdc1a0c9a06d21e4c",
+          "lastSyncedAt": "2026-12-01T13:11:26.908Z"
         }
       ]
     },
