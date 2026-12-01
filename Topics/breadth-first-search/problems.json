@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T13:07:03.585Z",
+  "updatedAt": "2026-12-01T13:08:59.061Z",
   "problems": [
     {
       "frontendId": "100",
@@ -103,7 +103,7 @@
           "filename": "0112-path-sum.java",
           "path": "0112-path-sum/0112-path-sum.java",
           "sha": "15313d42e01d6993427a2a473b4429d88fabbbc2",
-          "lastSyncedAt": "2026-12-01T12:47:56.887Z"
+          "lastSyncedAt": "2026-12-01T13:08:59.061Z"
         }
       ]
     },
