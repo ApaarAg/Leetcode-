@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T12:40:31.657Z",
+  "updatedAt": "2026-12-01T12:40:42.512Z",
   "problems": [
     {
       "frontendId": "50",
@@ -64,6 +64,26 @@
           "path": "0258-add-digits/0258-add-digits.java",
           "sha": "daf6e6b9036c204c3b7adde63648e85ae0cb756b",
           "lastSyncedAt": "2026-12-01T12:35:52.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0342-power-of-four.java",
+          "path": "0342-power-of-four/0342-power-of-four.java",
+          "sha": "30be14c13ecf01137cbaf30c69b2c0bc7aa03d8f",
+          "lastSyncedAt": "2026-12-01T12:40:42.512Z"
         }
       ]
     },
