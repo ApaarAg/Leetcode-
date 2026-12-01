@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-01T13:15:24.450Z",
+  "updatedAt": "2026-12-01T13:15:33.875Z",
   "problems": [
     {
       "frontendId": "17",
@@ -144,6 +144,26 @@
           "path": "0079-word-search/0079-word-search.java",
           "sha": "d0fdd14f396ecf3610aeb5cbb6d11b3ef1a5421f",
           "lastSyncedAt": "2026-12-01T13:14:39.302Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "problemName": "0090-subsets-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+      "folderPath": "0090-subsets-ii/",
+      "readmePath": "0090-subsets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0090-subsets-ii.java",
+          "path": "0090-subsets-ii/0090-subsets-ii.java",
+          "sha": "8eafa4d0f296f390d200f2956a06ee59299f59f1",
+          "lastSyncedAt": "2026-12-01T13:15:33.875Z"
         }
       ]
     },
