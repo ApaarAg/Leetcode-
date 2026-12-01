@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T13:10:16.635Z",
+  "updatedAt": "2026-12-01T13:13:46.359Z",
   "problems": [
     {
       "frontendId": "22",
@@ -184,6 +184,26 @@
           "path": "0752-open-the-lock/0752-open-the-lock.java",
           "sha": "ea953778a9674ee5102e1a5a358d081caf58c3c5",
           "lastSyncedAt": "2026-12-01T13:06:32.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "784",
+      "title": "Letter Case Permutation",
+      "slug": "letter-case-permutation",
+      "problemName": "0784-letter-case-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-case-permutation/",
+      "folderPath": "0784-letter-case-permutation/",
+      "readmePath": "0784-letter-case-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0784-letter-case-permutation.java",
+          "path": "0784-letter-case-permutation/0784-letter-case-permutation.java",
+          "sha": "f0b25d472327d404435cc1b90f6857aa691aab44",
+          "lastSyncedAt": "2026-12-01T13:13:46.359Z"
         }
       ]
     },
