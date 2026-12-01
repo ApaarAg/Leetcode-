@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T13:22:01.446Z",
+  "updatedAt": "2026-12-01T13:23:54.225Z",
   "problems": [
     {
       "frontendId": "50",
@@ -144,6 +144,26 @@
           "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.java",
           "sha": "4fa69ec84b22d9c7eb693a0439ee2969303e453c",
           "lastSyncedAt": "2026-12-01T12:58:35.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "382",
+      "title": "Linked List Random Node",
+      "slug": "linked-list-random-node",
+      "problemName": "0382-linked-list-random-node",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-random-node/",
+      "folderPath": "0382-linked-list-random-node/",
+      "readmePath": "0382-linked-list-random-node/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0382-linked-list-random-node.java",
+          "path": "0382-linked-list-random-node/0382-linked-list-random-node.java",
+          "sha": "c5074e55cea73a6498a9f4ca329cb09ba1dd081d",
+          "lastSyncedAt": "2026-12-01T13:23:54.225Z"
         }
       ]
     },
