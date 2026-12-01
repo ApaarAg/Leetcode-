@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T13:16:42.844Z",
+  "updatedAt": "2026-12-01T13:17:06.282Z",
   "problems": [
     {
       "frontendId": "79",
@@ -424,6 +424,26 @@
           "path": "0863-all-nodes-distance-k-in-binary-tree/0863-all-nodes-distance-k-in-binary-tree.java",
           "sha": "ab0fbb3214b8639ba8021214381167a108051e51",
           "lastSyncedAt": "2026-12-01T12:55:09.431Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1020",
+      "title": "Number of Enclaves",
+      "slug": "number-of-enclaves",
+      "problemName": "1020-number-of-enclaves",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-enclaves/",
+      "folderPath": "1020-number-of-enclaves/",
+      "readmePath": "1020-number-of-enclaves/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1020-number-of-enclaves.java",
+          "path": "1020-number-of-enclaves/1020-number-of-enclaves.java",
+          "sha": "4137a11fc064068c972d3cd2701f9f81cfc1c6de",
+          "lastSyncedAt": "2026-12-01T13:17:06.282Z"
         }
       ]
     },
