@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T13:09:57.423Z",
+  "updatedAt": "2026-12-01T13:16:11.518Z",
   "problems": [
     {
       "frontendId": "100",
@@ -384,6 +384,26 @@
           "path": "0863-all-nodes-distance-k-in-binary-tree/0863-all-nodes-distance-k-in-binary-tree.java",
           "sha": "ab0fbb3214b8639ba8021214381167a108051e51",
           "lastSyncedAt": "2026-12-01T12:55:09.431Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "994",
+      "title": "Rotting Oranges",
+      "slug": "rotting-oranges",
+      "problemName": "0994-rotting-oranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotting-oranges/",
+      "folderPath": "0994-rotting-oranges/",
+      "readmePath": "0994-rotting-oranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0994-rotting-oranges.java",
+          "path": "0994-rotting-oranges/0994-rotting-oranges.java",
+          "sha": "a601df77f47608705401c5dd3ba84b4c92fa8932",
+          "lastSyncedAt": "2026-12-01T13:16:11.518Z"
         }
       ]
     },
