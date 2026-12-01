@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-01T12:46:23.910Z",
+  "updatedAt": "2026-12-01T12:46:38.493Z",
   "problems": [
     {
       "frontendId": "225",
@@ -64,6 +64,26 @@
           "path": "0649-dota2-senate/0649-dota2-senate.java",
           "sha": "2cc6dcbd1640703ddc6e9d3dc84f7ae0aede6068",
           "lastSyncedAt": "2026-12-01T12:40:59.756Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "933",
+      "title": "Number of Recent Calls",
+      "slug": "number-of-recent-calls",
+      "problemName": "0933-number-of-recent-calls",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-recent-calls/",
+      "folderPath": "0933-number-of-recent-calls/",
+      "readmePath": "0933-number-of-recent-calls/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0933-number-of-recent-calls.java",
+          "path": "0933-number-of-recent-calls/0933-number-of-recent-calls.java",
+          "sha": "4000ef99b470da0d844e3c20566361b0e5ca7e19",
+          "lastSyncedAt": "2026-12-01T12:46:38.493Z"
         }
       ]
     },
