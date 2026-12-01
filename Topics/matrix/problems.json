@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T13:17:06.282Z",
+  "updatedAt": "2026-12-01T13:17:42.327Z",
   "problems": [
     {
       "frontendId": "79",
@@ -44,6 +44,26 @@
           "path": "0130-surrounded-regions/0130-surrounded-regions.java",
           "sha": "660835d983c0af0085fa987b28c4160d556a87af",
           "lastSyncedAt": "2026-12-01T13:16:25.815Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "200",
+      "title": "Number of Islands",
+      "slug": "number-of-islands",
+      "problemName": "0200-number-of-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+      "folderPath": "0200-number-of-islands/",
+      "readmePath": "0200-number-of-islands/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0200-number-of-islands.java",
+          "path": "0200-number-of-islands/0200-number-of-islands.java",
+          "sha": "097394d3c5f9f6229bc07191b7a573f954e0e20a",
+          "lastSyncedAt": "2026-12-01T13:17:42.327Z"
         }
       ]
     },
