@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T12:29:55.345Z",
+  "updatedAt": "2026-12-01T12:30:28.275Z",
   "problems": [
     {
       "frontendId": "102",
@@ -24,6 +24,26 @@
           "path": "0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.java",
           "sha": "ea5213c3d682bb0a0c68a192a2936046fd69efa9",
           "lastSyncedAt": "2026-12-01T12:28:40.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "637",
+      "title": "Average of Levels in Binary Tree",
+      "slug": "average-of-levels-in-binary-tree",
+      "problemName": "0637-average-of-levels-in-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/average-of-levels-in-binary-tree/",
+      "folderPath": "0637-average-of-levels-in-binary-tree/",
+      "readmePath": "0637-average-of-levels-in-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0637-average-of-levels-in-binary-tree.java",
+          "path": "0637-average-of-levels-in-binary-tree/0637-average-of-levels-in-binary-tree.java",
+          "sha": "fc2af8de2bdf3d24ddf2b1e6db905bd59cbd227c",
+          "lastSyncedAt": "2026-12-01T12:30:28.275Z"
         }
       ]
     },
