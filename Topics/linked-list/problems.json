@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T12:46:49.825Z",
+  "updatedAt": "2026-12-01T12:48:48.331Z",
   "problems": [
     {
       "frontendId": "21",
@@ -44,6 +44,26 @@
           "path": "0148-sort-list/0148-sort-list.java",
           "sha": "495a2b8468df29015804959d14ddb25d1ad0ff77",
           "lastSyncedAt": "2026-12-01T12:36:30.499Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "problemName": "0206-reverse-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+      "folderPath": "0206-reverse-linked-list/",
+      "readmePath": "0206-reverse-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0206-reverse-linked-list.java",
+          "path": "0206-reverse-linked-list/0206-reverse-linked-list.java",
+          "sha": "8f169204909eb31cf8985f63679fdce3a87b56c1",
+          "lastSyncedAt": "2026-12-01T12:48:48.331Z"
         }
       ]
     },
