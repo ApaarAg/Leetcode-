@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:18:21.546Z",
+  "updatedAt": "2026-12-01T13:18:38.815Z",
   "problems": [
     {
       "frontendId": "39",
@@ -1304,6 +1304,26 @@
           "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
           "sha": "4050ab9bb053c5eee8272882a10a3eed6e9c9bdc",
           "lastSyncedAt": "2026-12-01T13:09:48.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3727",
+      "title": "Maximum Alternating Sum of Squares",
+      "slug": "maximum-alternating-sum-of-squares",
+      "problemName": "3727-maximum-alternating-sum-of-squares",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-alternating-sum-of-squares/",
+      "folderPath": "3727-maximum-alternating-sum-of-squares/",
+      "readmePath": "3727-maximum-alternating-sum-of-squares/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3727-maximum-alternating-sum-of-squares.java",
+          "path": "3727-maximum-alternating-sum-of-squares/3727-maximum-alternating-sum-of-squares.java",
+          "sha": "b948d7d8a49f31f8af811f6a711401e3881b7bc3",
+          "lastSyncedAt": "2026-12-01T13:18:38.815Z"
         }
       ]
     },
