@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T12:54:20.105Z",
+  "updatedAt": "2026-12-01T12:55:09.431Z",
   "problems": [
     {
       "frontendId": "100",
@@ -383,7 +383,7 @@
           "filename": "0863-all-nodes-distance-k-in-binary-tree.java",
           "path": "0863-all-nodes-distance-k-in-binary-tree/0863-all-nodes-distance-k-in-binary-tree.java",
           "sha": "ab0fbb3214b8639ba8021214381167a108051e51",
-          "lastSyncedAt": "2026-12-01T12:29:55.345Z"
+          "lastSyncedAt": "2026-12-01T12:55:09.431Z"
         }
       ]
     },
