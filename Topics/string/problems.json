@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T12:38:45.036Z",
+  "updatedAt": "2026-12-01T12:39:10.348Z",
   "problems": [
     {
       "frontendId": "212",
@@ -104,6 +104,26 @@
           "path": "1405-longest-happy-string/1405-longest-happy-string.java",
           "sha": "1daecf84d95f4acc45bab7e96553395456777ce7",
           "lastSyncedAt": "2026-12-01T12:38:11.180Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3841",
+      "title": "Palindromic Path Queries in a Tree",
+      "slug": "palindromic-path-queries-in-a-tree",
+      "problemName": "3841-palindromic-path-queries-in-a-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-path-queries-in-a-tree/",
+      "folderPath": "3841-palindromic-path-queries-in-a-tree/",
+      "readmePath": "3841-palindromic-path-queries-in-a-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3841-palindromic-path-queries-in-a-tree.java",
+          "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
+          "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
+          "lastSyncedAt": "2026-12-01T12:39:10.348Z"
         }
       ]
     },
