@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T13:16:25.815Z",
+  "updatedAt": "2026-12-01T13:16:42.844Z",
   "problems": [
     {
       "frontendId": "79",
@@ -84,6 +84,26 @@
           "path": "0542-01-matrix/0542-01-matrix.java",
           "sha": "f0c4fc2dcafd4ee8fa129a06a2b71d2bc799f94a",
           "lastSyncedAt": "2026-12-01T13:07:03.585Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "695",
+      "title": "Max Area of Island",
+      "slug": "max-area-of-island",
+      "problemName": "0695-max-area-of-island",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-area-of-island/",
+      "folderPath": "0695-max-area-of-island/",
+      "readmePath": "0695-max-area-of-island/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0695-max-area-of-island.java",
+          "path": "0695-max-area-of-island/0695-max-area-of-island.java",
+          "sha": "a60ebd9ee492d036a80e16664a699b536eb5091e",
+          "lastSyncedAt": "2026-12-01T13:16:42.844Z"
         }
       ]
     },
