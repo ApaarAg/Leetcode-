@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T13:02:47.139Z",
+  "updatedAt": "2026-12-01T13:03:17.679Z",
   "problems": [
     {
       "frontendId": "50",
@@ -203,7 +203,7 @@
           "filename": "0779-k-th-symbol-in-grammar.java",
           "path": "0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
           "sha": "0a70232a15b299a117ec636fb2427fa9338bbff0",
-          "lastSyncedAt": "2026-12-01T12:40:31.657Z"
+          "lastSyncedAt": "2026-12-01T13:03:17.679Z"
         }
       ]
     },
