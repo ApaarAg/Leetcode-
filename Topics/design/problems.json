@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T13:07:58.538Z",
+  "updatedAt": "2026-12-01T13:08:06.525Z",
   "problems": [
     {
       "frontendId": "155",
@@ -83,7 +83,7 @@
           "filename": "0622-design-circular-queue.java",
           "path": "0622-design-circular-queue/0622-design-circular-queue.java",
           "sha": "1a0419a8af0cc1a72ad0195323d80eeb9a7b8155",
-          "lastSyncedAt": "2026-12-01T12:46:49.825Z"
+          "lastSyncedAt": "2026-12-01T13:08:06.525Z"
         }
       ]
     },
