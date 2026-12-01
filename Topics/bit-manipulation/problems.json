@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T13:08:35.280Z",
+  "updatedAt": "2026-12-01T13:09:48.924Z",
   "problems": [
     {
       "frontendId": "78",
@@ -163,7 +163,7 @@
           "filename": "3644-maximum-k-to-sort-a-permutation.java",
           "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
           "sha": "4050ab9bb053c5eee8272882a10a3eed6e9c9bdc",
-          "lastSyncedAt": "2026-12-01T12:49:04.385Z"
+          "lastSyncedAt": "2026-12-01T13:09:48.924Z"
         }
       ]
     },
