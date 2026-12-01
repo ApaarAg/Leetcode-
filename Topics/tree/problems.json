@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T12:48:11.634Z",
+  "updatedAt": "2026-12-01T12:48:25.200Z",
   "problems": [
     {
       "frontendId": "98",
@@ -24,6 +24,26 @@
           "path": "0098-validate-binary-search-tree/0098-validate-binary-search-tree.java",
           "sha": "deb768db7eb2b6daaa66b0193aa599897cce7bef",
           "lastSyncedAt": "2026-12-01T12:30:13.040Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "100",
+      "title": "Same Tree",
+      "slug": "same-tree",
+      "problemName": "0100-same-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+      "folderPath": "0100-same-tree/",
+      "readmePath": "0100-same-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0100-same-tree.java",
+          "path": "0100-same-tree/0100-same-tree.java",
+          "sha": "20d889b62d5bdd351c42c578d677f7f3cc9f5edf",
+          "lastSyncedAt": "2026-12-01T12:48:25.200Z"
         }
       ]
     },
