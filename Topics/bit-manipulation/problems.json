@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T12:49:04.385Z",
+  "updatedAt": "2026-12-01T12:55:58.372Z",
   "problems": [
     {
       "frontendId": "78",
@@ -43,7 +43,7 @@
           "filename": "0222-count-complete-tree-nodes.java",
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.java",
           "sha": "38073b9bc59fc7f162f8fe433af487ce95a3fe5b",
-          "lastSyncedAt": "2026-12-01T12:31:02.395Z"
+          "lastSyncedAt": "2026-12-01T12:55:58.372Z"
         }
       ]
     },
