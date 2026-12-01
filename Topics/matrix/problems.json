@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T12:33:32.142Z",
+  "updatedAt": "2026-12-01T12:37:05.535Z",
   "problems": [
     {
       "frontendId": "212",
@@ -24,6 +24,26 @@
           "path": "0212-word-search-ii/0212-word-search-ii.java",
           "sha": "f1e4047702ced3e754106a1bb565c3c3e01ec092",
           "lastSyncedAt": "2026-12-01T12:33:32.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "778",
+      "title": "Swim in Rising Water",
+      "slug": "swim-in-rising-water",
+      "problemName": "0778-swim-in-rising-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/",
+      "folderPath": "0778-swim-in-rising-water/",
+      "readmePath": "0778-swim-in-rising-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0778-swim-in-rising-water.java",
+          "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
+          "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
+          "lastSyncedAt": "2026-12-01T12:37:05.535Z"
         }
       ]
     }
