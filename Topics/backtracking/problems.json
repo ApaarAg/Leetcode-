@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-01T12:57:48.746Z",
+  "updatedAt": "2026-12-01T12:58:03.308Z",
   "problems": [
     {
       "frontendId": "22",
@@ -43,7 +43,7 @@
           "filename": "0052-n-queens-ii.java",
           "path": "0052-n-queens-ii/0052-n-queens-ii.java",
           "sha": "ea8928a047e9c3a892968131026ff6aeba75c48b",
-          "lastSyncedAt": "2026-12-01T12:33:54.711Z"
+          "lastSyncedAt": "2026-12-01T12:58:03.308Z"
         }
       ]
     },
