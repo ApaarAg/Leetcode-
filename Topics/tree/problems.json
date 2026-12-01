@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T12:33:07.361Z",
+  "updatedAt": "2026-12-01T12:33:21.298Z",
   "problems": [
     {
       "frontendId": "98",
@@ -184,6 +184,26 @@
           "path": "0637-average-of-levels-in-binary-tree/0637-average-of-levels-in-binary-tree.java",
           "sha": "fc2af8de2bdf3d24ddf2b1e6db905bd59cbd227c",
           "lastSyncedAt": "2026-12-01T12:30:28.275Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "700",
+      "title": "Search in a Binary Search Tree",
+      "slug": "search-in-a-binary-search-tree",
+      "problemName": "0700-search-in-a-binary-search-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+      "folderPath": "0700-search-in-a-binary-search-tree/",
+      "readmePath": "0700-search-in-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0700-search-in-a-binary-search-tree.java",
+          "path": "0700-search-in-a-binary-search-tree/0700-search-in-a-binary-search-tree.java",
+          "sha": "ec1172b08d9a9c61fcc7791a6c4e2f31f3cf7f90",
+          "lastSyncedAt": "2026-12-01T12:33:21.298Z"
         }
       ]
     },
