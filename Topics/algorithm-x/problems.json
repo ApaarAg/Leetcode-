@@ -5,8 +5,28 @@
     "name": "Algorithm X",
     "tagId": "95488"
   },
-  "updatedAt": "2026-12-01T12:58:03.308Z",
+  "updatedAt": "2026-12-01T13:14:28.715Z",
   "problems": [
+    {
+      "frontendId": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "problemName": "0051-n-queens",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+      "folderPath": "0051-n-queens/",
+      "readmePath": "0051-n-queens/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0051-n-queens.java",
+          "path": "0051-n-queens/0051-n-queens.java",
+          "sha": "94c7308fe522d9fe533743a87e94b8a235375a1e",
+          "lastSyncedAt": "2026-12-01T13:14:28.715Z"
+        }
+      ]
+    },
     {
       "frontendId": "52",
       "title": "N-Queens II",
