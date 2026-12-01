@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T12:36:30.499Z",
+  "updatedAt": "2026-12-01T12:36:56.719Z",
   "problems": [
     {
       "frontendId": "148",
@@ -44,6 +44,26 @@
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "a46175df0d56216dfb6aa1494d2e9cd61b3623c8",
           "lastSyncedAt": "2026-12-01T12:27:53.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0344-reverse-string.java",
+          "path": "0344-reverse-string/0344-reverse-string.java",
+          "sha": "2496fd56ff763b2ae97904a41fd2a009dd20e024",
+          "lastSyncedAt": "2026-12-01T12:36:56.719Z"
         }
       ]
     },
