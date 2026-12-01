@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:18:38.815Z",
+  "updatedAt": "2026-12-01T13:18:50.410Z",
   "problems": [
     {
       "frontendId": "39",
@@ -1224,6 +1224,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "5a3a700457a5a84c4d5a70fb6e1ccefa1a73b022",
           "lastSyncedAt": "2026-12-01T13:10:07.983Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2897",
+      "title": "Apply Operations on Array to Maximize Sum of Squares",
+      "slug": "apply-operations-on-array-to-maximize-sum-of-squares",
+      "problemName": "2897-apply-operations-on-array-to-maximize-sum-of-squares",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/",
+      "folderPath": "2897-apply-operations-on-array-to-maximize-sum-of-squares/",
+      "readmePath": "2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
+          "path": "2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
+          "sha": "24d3ace51165210fb0ef8414fac1394eb6912303",
+          "lastSyncedAt": "2026-12-01T13:18:50.410Z"
         }
       ]
     },
