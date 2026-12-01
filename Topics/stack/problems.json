@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T13:19:54.812Z",
+  "updatedAt": "2026-12-01T13:21:23.642Z",
   "problems": [
     {
       "frontendId": "150",
@@ -84,6 +84,26 @@
           "path": "0735-asteroid-collision/0735-asteroid-collision.java",
           "sha": "396385e830cda45c80ac99aa512e5a27b6be68d7",
           "lastSyncedAt": "2026-12-01T13:04:12.442Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0856-score-of-parentheses.java",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.java",
+          "sha": "ce1bc336d04e8c7317edb24966b0bb48efbae161",
+          "lastSyncedAt": "2026-12-01T13:21:23.642Z"
         }
       ]
     },
