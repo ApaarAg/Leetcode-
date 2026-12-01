@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T13:16:11.518Z",
+  "updatedAt": "2026-12-01T13:16:25.815Z",
   "problems": [
     {
       "frontendId": "79",
@@ -24,6 +24,26 @@
           "path": "0079-word-search/0079-word-search.java",
           "sha": "d0fdd14f396ecf3610aeb5cbb6d11b3ef1a5421f",
           "lastSyncedAt": "2026-12-01T13:14:39.302Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "130",
+      "title": "Surrounded Regions",
+      "slug": "surrounded-regions",
+      "problemName": "0130-surrounded-regions",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/surrounded-regions/",
+      "folderPath": "0130-surrounded-regions/",
+      "readmePath": "0130-surrounded-regions/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0130-surrounded-regions.java",
+          "path": "0130-surrounded-regions/0130-surrounded-regions.java",
+          "sha": "660835d983c0af0085fa987b28c4160d556a87af",
+          "lastSyncedAt": "2026-12-01T13:16:25.815Z"
         }
       ]
     },
