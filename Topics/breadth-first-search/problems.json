@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T12:44:50.794Z",
+  "updatedAt": "2026-12-01T12:45:32.295Z",
   "problems": [
     {
       "frontendId": "101",
@@ -124,6 +124,26 @@
           "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
           "sha": "5178edcdb305756896c766e29c94f68fec08c802",
           "lastSyncedAt": "2026-12-01T12:30:51.080Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "542",
+      "title": "01 Matrix",
+      "slug": "01-matrix",
+      "problemName": "0542-01-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/01-matrix/",
+      "folderPath": "0542-01-matrix/",
+      "readmePath": "0542-01-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0542-01-matrix.java",
+          "path": "0542-01-matrix/0542-01-matrix.java",
+          "sha": "f0c4fc2dcafd4ee8fa129a06a2b71d2bc799f94a",
+          "lastSyncedAt": "2026-12-01T12:45:32.295Z"
         }
       ]
     },
