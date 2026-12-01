@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:45:59.349Z",
+  "updatedAt": "2026-12-01T12:46:23.910Z",
   "problems": [
     {
       "frontendId": "108",
@@ -444,6 +444,26 @@
           "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
           "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
           "lastSyncedAt": "2026-12-01T12:37:05.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "950",
+      "title": "Reveal Cards In Increasing Order",
+      "slug": "reveal-cards-in-increasing-order",
+      "problemName": "0950-reveal-cards-in-increasing-order",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reveal-cards-in-increasing-order/",
+      "folderPath": "0950-reveal-cards-in-increasing-order/",
+      "readmePath": "0950-reveal-cards-in-increasing-order/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0950-reveal-cards-in-increasing-order.java",
+          "path": "0950-reveal-cards-in-increasing-order/0950-reveal-cards-in-increasing-order.java",
+          "sha": "0ab75858d17aa32ee5117f6df39d2ca790e9fb0a",
+          "lastSyncedAt": "2026-12-01T12:46:23.910Z"
         }
       ]
     },
