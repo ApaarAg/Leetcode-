@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T12:42:42.734Z",
+  "updatedAt": "2026-12-01T12:43:04.037Z",
   "problems": [
     {
       "frontendId": "295",
@@ -24,6 +24,26 @@
           "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.java",
           "sha": "196852078c7229448600221ae77b2d26cba0c8bf",
           "lastSyncedAt": "2026-12-01T12:42:15.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0451-sort-characters-by-frequency.java",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.java",
+          "sha": "e3b16ffcb03cdc44e39d01404e2dc3e0b5cd4821",
+          "lastSyncedAt": "2026-12-01T12:43:04.037Z"
         }
       ]
     },
