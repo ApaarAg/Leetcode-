@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T13:16:11.518Z",
+  "updatedAt": "2026-12-01T13:16:25.815Z",
   "problems": [
     {
       "frontendId": "100",
@@ -104,6 +104,26 @@
           "path": "0112-path-sum/0112-path-sum.java",
           "sha": "15313d42e01d6993427a2a473b4429d88fabbbc2",
           "lastSyncedAt": "2026-12-01T13:08:59.061Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "130",
+      "title": "Surrounded Regions",
+      "slug": "surrounded-regions",
+      "problemName": "0130-surrounded-regions",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/surrounded-regions/",
+      "folderPath": "0130-surrounded-regions/",
+      "readmePath": "0130-surrounded-regions/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0130-surrounded-regions.java",
+          "path": "0130-surrounded-regions/0130-surrounded-regions.java",
+          "sha": "660835d983c0af0085fa987b28c4160d556a87af",
+          "lastSyncedAt": "2026-12-01T13:16:25.815Z"
         }
       ]
     },
