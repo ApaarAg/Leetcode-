@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "ordered-set",
+    "name": "Ordered Set",
+    "tagId": "61070"
+  },
+  "updatedAt": "2026-12-01T12:37:40.870Z",
+  "problems": [
+    {
+      "frontendId": "855",
+      "title": "Exam Room",
+      "slug": "exam-room",
+      "problemName": "0855-exam-room",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/exam-room/",
+      "folderPath": "0855-exam-room/",
+      "readmePath": "0855-exam-room/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0855-exam-room.java",
+          "path": "0855-exam-room/0855-exam-room.java",
+          "sha": "22733aabda4f7347b13cb77a2d53eed272d922a2",
+          "lastSyncedAt": "2026-12-01T12:37:40.870Z"
+        }
+      ]
+    }
+  ]
+}
