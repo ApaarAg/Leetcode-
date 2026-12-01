@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:10:07.983Z",
+  "updatedAt": "2026-12-01T13:10:13.507Z",
   "problems": [
     {
       "frontendId": "78",
@@ -923,7 +923,7 @@
           "filename": "3942-minimum-operations-to-sort-a-permutation.java",
           "path": "3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.java",
           "sha": "4376b6a7b22dcbabe48bf332d6b20135e85fdf25",
-          "lastSyncedAt": "2026-12-01T12:49:39.692Z"
+          "lastSyncedAt": "2026-12-01T13:10:13.507Z"
         }
       ]
     }
