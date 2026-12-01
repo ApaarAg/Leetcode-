@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T12:42:31.564Z",
+  "updatedAt": "2026-12-01T12:42:42.734Z",
   "problems": [
     {
       "frontendId": "295",
@@ -44,6 +44,26 @@
           "path": "0506-relative-ranks/0506-relative-ranks.java",
           "sha": "dce4bbd433ea2d47151ea32f67fb144c5fb0a8b1",
           "lastSyncedAt": "2026-12-01T12:41:44.272Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "621",
+      "title": "Task Scheduler",
+      "slug": "task-scheduler",
+      "problemName": "0621-task-scheduler",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/task-scheduler/",
+      "folderPath": "0621-task-scheduler/",
+      "readmePath": "0621-task-scheduler/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0621-task-scheduler.java",
+          "path": "0621-task-scheduler/0621-task-scheduler.java",
+          "sha": "801c396df61d0c98d4d13eed48f784dc968a9123",
+          "lastSyncedAt": "2026-12-01T12:42:42.734Z"
         }
       ]
     },
