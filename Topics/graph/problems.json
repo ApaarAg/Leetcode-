@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-01T13:18:32.322Z",
+  "updatedAt": "2026-12-01T13:19:03.347Z",
   "problems": [
     {
       "frontendId": "207",
@@ -164,6 +164,26 @@
           "path": "1791-find-center-of-star-graph/1791-find-center-of-star-graph.java",
           "sha": "0de5d8d53d6084a17cced4377d245161e4f99851",
           "lastSyncedAt": "2026-12-01T13:18:32.322Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1971",
+      "title": "Find if Path Exists in Graph",
+      "slug": "find-if-path-exists-in-graph",
+      "problemName": "1971-find-if-path-exists-in-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+      "folderPath": "1971-find-if-path-exists-in-graph/",
+      "readmePath": "1971-find-if-path-exists-in-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1971-find-if-path-exists-in-graph.java",
+          "path": "1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph.java",
+          "sha": "15f1209dcdd5b63c02ed61e0d81804ab58a4a37d",
+          "lastSyncedAt": "2026-12-01T13:19:03.347Z"
         }
       ]
     },
