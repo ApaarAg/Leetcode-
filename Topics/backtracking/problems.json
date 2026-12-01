@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "backtracking",
+    "name": "Backtracking",
+    "tagId": "14"
+  },
+  "updatedAt": "2026-12-01T12:33:32.142Z",
+  "problems": [
+    {
+      "frontendId": "212",
+      "title": "Word Search II",
+      "slug": "word-search-ii",
+      "problemName": "0212-word-search-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/word-search-ii/",
+      "folderPath": "0212-word-search-ii/",
+      "readmePath": "0212-word-search-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0212-word-search-ii.java",
+          "path": "0212-word-search-ii/0212-word-search-ii.java",
+          "sha": "f1e4047702ced3e754106a1bb565c3c3e01ec092",
+          "lastSyncedAt": "2026-12-01T12:33:32.142Z"
+        }
+      ]
+    }
+  ]
+}
