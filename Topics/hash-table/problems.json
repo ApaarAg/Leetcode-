@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T13:15:58.675Z",
+  "updatedAt": "2026-12-01T13:18:21.546Z",
   "problems": [
     {
       "frontendId": "17",
@@ -224,6 +224,26 @@
           "path": "0863-all-nodes-distance-k-in-binary-tree/0863-all-nodes-distance-k-in-binary-tree.java",
           "sha": "ab0fbb3214b8639ba8021214381167a108051e51",
           "lastSyncedAt": "2026-12-01T12:55:09.431Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "997",
+      "title": "Find the Town Judge",
+      "slug": "find-the-town-judge",
+      "problemName": "0997-find-the-town-judge",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-town-judge/",
+      "folderPath": "0997-find-the-town-judge/",
+      "readmePath": "0997-find-the-town-judge/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0997-find-the-town-judge.java",
+          "path": "0997-find-the-town-judge/0997-find-the-town-judge.java",
+          "sha": "8f1b3b129b28e24fdc70a2a0fee5cda5c894e693",
+          "lastSyncedAt": "2026-12-01T13:18:21.546Z"
         }
       ]
     },
