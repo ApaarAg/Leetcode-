@@ -5,8 +5,28 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-01T12:40:59.756Z",
+  "updatedAt": "2026-12-01T12:42:05.267Z",
   "problems": [
+    {
+      "frontendId": "225",
+      "title": "Implement Stack using Queues",
+      "slug": "implement-stack-using-queues",
+      "problemName": "0225-implement-stack-using-queues",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
+      "folderPath": "0225-implement-stack-using-queues/",
+      "readmePath": "0225-implement-stack-using-queues/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0225-implement-stack-using-queues.java",
+          "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
+          "sha": "6060f8a2108c8860126e4a080beeb288b3df4813",
+          "lastSyncedAt": "2026-12-01T12:42:05.267Z"
+        }
+      ]
+    },
     {
       "frontendId": "649",
       "title": "Dota2 Senate",
