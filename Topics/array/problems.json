@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:49:39.692Z",
+  "updatedAt": "2026-12-01T12:49:51.699Z",
   "problems": [
     {
       "frontendId": "78",
@@ -804,6 +804,26 @@
           "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
           "sha": "6f67ad554fb3b7d028fe0f4e07618c4c920ef444",
           "lastSyncedAt": "2026-12-01T12:40:00.953Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "3886-sum-of-sortable-integers/",
+      "readmePath": "3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3886-sum-of-sortable-integers.java",
+          "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.java",
+          "sha": "bb53ec8ca5c7974f8f0fed7473c8fe70594293d1",
+          "lastSyncedAt": "2026-12-01T12:49:51.699Z"
         }
       ]
     },
