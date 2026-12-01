@@ -5,7 +5,7 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-01T12:59:36.611Z",
+  "updatedAt": "2026-12-01T13:10:50.945Z",
   "problems": [
     {
       "frontendId": "397",
@@ -64,6 +64,26 @@
           "path": "0698-partition-to-k-equal-sum-subsets/0698-partition-to-k-equal-sum-subsets.java",
           "sha": "5fc2ec19fd6193982d4d30a3664dd9ee757fb10d",
           "lastSyncedAt": "2026-12-01T12:58:08.429Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1137",
+      "title": "N-th Tribonacci Number",
+      "slug": "n-th-tribonacci-number",
+      "problemName": "1137-n-th-tribonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-th-tribonacci-number/",
+      "folderPath": "1137-n-th-tribonacci-number/",
+      "readmePath": "1137-n-th-tribonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1137-n-th-tribonacci-number.java",
+          "path": "1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.java",
+          "sha": "a3bc82e00b544e2aa2c70706c6efd67d64667061",
+          "lastSyncedAt": "2026-12-01T13:10:50.945Z"
         }
       ]
     }
