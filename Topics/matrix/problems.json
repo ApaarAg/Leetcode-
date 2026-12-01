@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T12:40:00.953Z",
+  "updatedAt": "2026-12-01T12:44:38.542Z",
   "problems": [
     {
       "frontendId": "212",
@@ -44,6 +44,26 @@
           "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
           "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
           "lastSyncedAt": "2026-12-01T12:37:05.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1091",
+      "title": "Shortest Path in Binary Matrix",
+      "slug": "shortest-path-in-binary-matrix",
+      "problemName": "1091-shortest-path-in-binary-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+      "folderPath": "1091-shortest-path-in-binary-matrix/",
+      "readmePath": "1091-shortest-path-in-binary-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1091-shortest-path-in-binary-matrix.java",
+          "path": "1091-shortest-path-in-binary-matrix/1091-shortest-path-in-binary-matrix.java",
+          "sha": "c2d7ad7885007c60028aeb4d584a592b8373f2b9",
+          "lastSyncedAt": "2026-12-01T12:44:38.542Z"
         }
       ]
     },
