@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T12:43:04.037Z",
+  "updatedAt": "2026-12-01T12:43:24.225Z",
   "problems": [
     {
       "frontendId": "148",
@@ -204,6 +204,26 @@
           "path": "0721-accounts-merge/0721-accounts-merge.java",
           "sha": "1bc5ff246b7b2f01e7d11f6b02010423ff10387c",
           "lastSyncedAt": "2026-12-01T12:31:31.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "0973-k-closest-points-to-origin/",
+      "readmePath": "0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0973-k-closest-points-to-origin.java",
+          "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.java",
+          "sha": "95d94a67af382fe553eb6d6bfba2622c40fe8262",
+          "lastSyncedAt": "2026-12-01T12:43:24.225Z"
         }
       ]
     },
