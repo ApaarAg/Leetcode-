@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T12:35:27.661Z",
+  "updatedAt": "2026-12-01T12:37:05.535Z",
   "problems": [
     {
       "frontendId": "167",
@@ -64,6 +64,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
           "sha": "4b0c843e31880c0eef590ef9d70893e95ecdd100",
           "lastSyncedAt": "2026-12-01T12:29:18.989Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "778",
+      "title": "Swim in Rising Water",
+      "slug": "swim-in-rising-water",
+      "problemName": "0778-swim-in-rising-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/",
+      "folderPath": "0778-swim-in-rising-water/",
+      "readmePath": "0778-swim-in-rising-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0778-swim-in-rising-water.java",
+          "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
+          "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
+          "lastSyncedAt": "2026-12-01T12:37:05.535Z"
         }
       ]
     },
