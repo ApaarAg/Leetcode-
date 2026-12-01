@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:19:15.699Z",
+  "updatedAt": "2026-12-01T13:20:52.000Z",
   "problems": [
     {
       "frontendId": "39",
@@ -64,6 +64,26 @@
           "path": "0051-n-queens/0051-n-queens.java",
           "sha": "94c7308fe522d9fe533743a87e94b8a235375a1e",
           "lastSyncedAt": "2026-12-01T13:14:28.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "0075-sort-colors/",
+      "readmePath": "0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0075-sort-colors.java",
+          "path": "0075-sort-colors/0075-sort-colors.java",
+          "sha": "3d030c61fdcca2eb93c74d1e46e79bfdd0d3bd8d",
+          "lastSyncedAt": "2026-12-01T13:20:52.000Z"
         }
       ]
     },
