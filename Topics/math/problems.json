@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T12:36:03.105Z",
+  "updatedAt": "2026-12-01T12:36:49.248Z",
   "problems": [
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "0050-powx-n/",
+      "readmePath": "0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0050-powx-n.java",
+          "path": "0050-powx-n/0050-powx-n.java",
+          "sha": "9d6a402af2817de65d5d7ea0276e83e38270053b",
+          "lastSyncedAt": "2026-12-01T12:36:49.248Z"
+        }
+      ]
+    },
     {
       "frontendId": "258",
       "title": "Add Digits",
