@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T12:59:28.709Z",
+  "updatedAt": "2026-12-01T13:01:28.709Z",
   "problems": [
     {
       "frontendId": "258",
@@ -83,7 +83,7 @@
           "filename": "2073-time-needed-to-buy-tickets.java",
           "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
           "sha": "fd3e8e6a76cf552b1340e7697de05ab7638d0752",
-          "lastSyncedAt": "2026-12-01T12:38:21.787Z"
+          "lastSyncedAt": "2026-12-01T13:01:28.709Z"
         }
       ]
     },
