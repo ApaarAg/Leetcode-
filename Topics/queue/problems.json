@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-01T12:45:45.822Z",
+  "updatedAt": "2026-12-01T12:45:59.349Z",
   "problems": [
     {
       "frontendId": "225",
@@ -64,6 +64,26 @@
           "path": "0649-dota2-senate/0649-dota2-senate.java",
           "sha": "2cc6dcbd1640703ddc6e9d3dc84f7ae0aede6068",
           "lastSyncedAt": "2026-12-01T12:40:59.756Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1670",
+      "title": "Design Front Middle Back Queue",
+      "slug": "design-front-middle-back-queue",
+      "problemName": "1670-design-front-middle-back-queue",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-front-middle-back-queue/",
+      "folderPath": "1670-design-front-middle-back-queue/",
+      "readmePath": "1670-design-front-middle-back-queue/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1670-design-front-middle-back-queue.java",
+          "path": "1670-design-front-middle-back-queue/1670-design-front-middle-back-queue.java",
+          "sha": "b4926a14da248d80daa46592f6ce9a9a78495187",
+          "lastSyncedAt": "2026-12-01T12:45:59.349Z"
         }
       ]
     },
