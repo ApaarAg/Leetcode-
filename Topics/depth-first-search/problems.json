@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T13:16:25.815Z",
+  "updatedAt": "2026-12-01T13:16:42.844Z",
   "problems": [
     {
       "frontendId": "79",
@@ -304,6 +304,26 @@
           "path": "0637-average-of-levels-in-binary-tree/0637-average-of-levels-in-binary-tree.java",
           "sha": "fc2af8de2bdf3d24ddf2b1e6db905bd59cbd227c",
           "lastSyncedAt": "2026-12-01T12:55:33.887Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "695",
+      "title": "Max Area of Island",
+      "slug": "max-area-of-island",
+      "problemName": "0695-max-area-of-island",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-area-of-island/",
+      "folderPath": "0695-max-area-of-island/",
+      "readmePath": "0695-max-area-of-island/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0695-max-area-of-island.java",
+          "path": "0695-max-area-of-island/0695-max-area-of-island.java",
+          "sha": "a60ebd9ee492d036a80e16664a699b536eb5091e",
+          "lastSyncedAt": "2026-12-01T13:16:42.844Z"
         }
       ]
     },
