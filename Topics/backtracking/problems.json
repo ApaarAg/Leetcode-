@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-01T13:14:11.321Z",
+  "updatedAt": "2026-12-01T13:14:21.594Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "0212-word-search-ii/0212-word-search-ii.java",
           "sha": "f1e4047702ced3e754106a1bb565c3c3e01ec092",
           "lastSyncedAt": "2026-12-01T12:57:48.746Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "216",
+      "title": "Combination Sum III",
+      "slug": "combination-sum-iii",
+      "problemName": "0216-combination-sum-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum-iii/",
+      "folderPath": "0216-combination-sum-iii/",
+      "readmePath": "0216-combination-sum-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0216-combination-sum-iii.java",
+          "path": "0216-combination-sum-iii/0216-combination-sum-iii.java",
+          "sha": "a6bc8eae535c2bc61a1fa78b29a32e7502a3e8e4",
+          "lastSyncedAt": "2026-12-01T13:14:21.594Z"
         }
       ]
     },
