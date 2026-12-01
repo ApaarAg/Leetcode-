@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T13:14:00.390Z",
+  "updatedAt": "2026-12-01T13:14:11.321Z",
   "problems": [
     {
       "frontendId": "22",
@@ -44,6 +44,26 @@
           "path": "0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "29d3b0bbacfd36248bc6bd1afcbe08aa8334a235",
           "lastSyncedAt": "2026-12-01T13:11:17.691Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "131",
+      "title": "Palindrome Partitioning",
+      "slug": "palindrome-partitioning",
+      "problemName": "0131-palindrome-partitioning",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
+      "folderPath": "0131-palindrome-partitioning/",
+      "readmePath": "0131-palindrome-partitioning/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0131-palindrome-partitioning.java",
+          "path": "0131-palindrome-partitioning/0131-palindrome-partitioning.java",
+          "sha": "9469cbdf817a1f4e57861cb05714576e68afcf70",
+          "lastSyncedAt": "2026-12-01T13:14:11.321Z"
         }
       ]
     },
