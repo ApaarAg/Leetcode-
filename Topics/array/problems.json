@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:24:53.709Z",
+  "updatedAt": "2026-12-01T13:25:10.798Z",
   "problems": [
     {
       "frontendId": "39",
@@ -384,6 +384,26 @@
           "path": "0239-sliding-window-maximum/0239-sliding-window-maximum.java",
           "sha": "1b3ac59fde6c8d9bb379071bd72b7fca7ee2fcfb",
           "lastSyncedAt": "2026-12-01T13:12:49.967Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "28aac05d5a8deb255ee9b1245df8dd5fea569229",
+          "lastSyncedAt": "2026-12-01T13:25:10.798Z"
         }
       ]
     },
