@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T12:34:53.565Z",
+  "updatedAt": "2026-12-01T12:35:03.063Z",
   "problems": [
     {
       "frontendId": "368",
@@ -44,6 +44,26 @@
           "path": "0396-rotate-function/0396-rotate-function.java",
           "sha": "8e18256171159987c358666cc3273e80a6b18299",
           "lastSyncedAt": "2026-12-01T12:34:53.565Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "397",
+      "title": "Integer Replacement",
+      "slug": "integer-replacement",
+      "problemName": "0397-integer-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-replacement/",
+      "folderPath": "0397-integer-replacement/",
+      "readmePath": "0397-integer-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0397-integer-replacement.java",
+          "path": "0397-integer-replacement/0397-integer-replacement.java",
+          "sha": "6eda1119a04c61db888ca1730d93fa2a0e913308",
+          "lastSyncedAt": "2026-12-01T12:35:03.063Z"
         }
       ]
     },
