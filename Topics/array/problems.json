@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:41:31.372Z",
+  "updatedAt": "2026-12-01T12:41:44.272Z",
   "problems": [
     {
       "frontendId": "108",
@@ -224,6 +224,26 @@
           "path": "0473-matchsticks-to-square/0473-matchsticks-to-square.java",
           "sha": "0759ba2f2ab68e2a972fbfff8de9ce8195352861",
           "lastSyncedAt": "2026-12-01T12:34:26.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "506",
+      "title": "Relative Ranks",
+      "slug": "relative-ranks",
+      "problemName": "0506-relative-ranks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-ranks/",
+      "folderPath": "0506-relative-ranks/",
+      "readmePath": "0506-relative-ranks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0506-relative-ranks.java",
+          "path": "0506-relative-ranks/0506-relative-ranks.java",
+          "sha": "dce4bbd433ea2d47151ea32f67fb144c5fb0a8b1",
+          "lastSyncedAt": "2026-12-01T12:41:44.272Z"
         }
       ]
     },
