@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:33:32.142Z",
+  "updatedAt": "2026-12-01T12:34:04.800Z",
   "problems": [
     {
       "frontendId": "108",
@@ -124,6 +124,26 @@
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java",
           "sha": "8615accd101d505f547d9053d8dae2cbb65023ed",
           "lastSyncedAt": "2026-12-01T12:29:38.092Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "698",
+      "title": "Partition to K Equal Sum Subsets",
+      "slug": "partition-to-k-equal-sum-subsets",
+      "problemName": "0698-partition-to-k-equal-sum-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets/",
+      "folderPath": "0698-partition-to-k-equal-sum-subsets/",
+      "readmePath": "0698-partition-to-k-equal-sum-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0698-partition-to-k-equal-sum-subsets.java",
+          "path": "0698-partition-to-k-equal-sum-subsets/0698-partition-to-k-equal-sum-subsets.java",
+          "sha": "5fc2ec19fd6193982d4d30a3664dd9ee757fb10d",
+          "lastSyncedAt": "2026-12-01T12:34:04.800Z"
         }
       ]
     },
