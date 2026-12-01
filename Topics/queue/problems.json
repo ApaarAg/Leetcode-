@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-01T13:01:28.709Z",
+  "updatedAt": "2026-12-01T13:03:37.425Z",
   "problems": [
     {
       "frontendId": "225",
@@ -83,7 +83,7 @@
           "filename": "0649-dota2-senate.java",
           "path": "0649-dota2-senate/0649-dota2-senate.java",
           "sha": "2cc6dcbd1640703ddc6e9d3dc84f7ae0aede6068",
-          "lastSyncedAt": "2026-12-01T12:40:59.756Z"
+          "lastSyncedAt": "2026-12-01T13:03:37.425Z"
         }
       ]
     },
