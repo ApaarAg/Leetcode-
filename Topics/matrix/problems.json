@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T13:17:42.327Z",
+  "updatedAt": "2026-12-01T13:17:57.171Z",
   "problems": [
     {
       "frontendId": "79",
@@ -84,6 +84,26 @@
           "path": "0212-word-search-ii/0212-word-search-ii.java",
           "sha": "f1e4047702ced3e754106a1bb565c3c3e01ec092",
           "lastSyncedAt": "2026-12-01T12:57:48.746Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "463",
+      "title": "Island Perimeter",
+      "slug": "island-perimeter",
+      "problemName": "0463-island-perimeter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/island-perimeter/",
+      "folderPath": "0463-island-perimeter/",
+      "readmePath": "0463-island-perimeter/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0463-island-perimeter.java",
+          "path": "0463-island-perimeter/0463-island-perimeter.java",
+          "sha": "5f118bf2391b05195d75abb2c842c5b4acb3e3eb",
+          "lastSyncedAt": "2026-12-01T13:17:57.171Z"
         }
       ]
     },
