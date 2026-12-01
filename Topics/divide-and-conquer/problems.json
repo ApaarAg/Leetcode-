@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-01T12:36:30.499Z",
+  "updatedAt": "2026-12-01T12:39:10.348Z",
   "problems": [
     {
       "frontendId": "108",
@@ -44,6 +44,26 @@
           "path": "0148-sort-list/0148-sort-list.java",
           "sha": "495a2b8468df29015804959d14ddb25d1ad0ff77",
           "lastSyncedAt": "2026-12-01T12:36:30.499Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3841",
+      "title": "Palindromic Path Queries in a Tree",
+      "slug": "palindromic-path-queries-in-a-tree",
+      "problemName": "3841-palindromic-path-queries-in-a-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-path-queries-in-a-tree/",
+      "folderPath": "3841-palindromic-path-queries-in-a-tree/",
+      "readmePath": "3841-palindromic-path-queries-in-a-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3841-palindromic-path-queries-in-a-tree.java",
+          "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
+          "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
+          "lastSyncedAt": "2026-12-01T12:39:10.348Z"
         }
       ]
     }
