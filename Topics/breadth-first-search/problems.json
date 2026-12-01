@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T12:30:51.080Z",
+  "updatedAt": "2026-12-01T12:31:31.336Z",
   "problems": [
     {
       "frontendId": "102",
@@ -84,6 +84,26 @@
           "path": "0637-average-of-levels-in-binary-tree/0637-average-of-levels-in-binary-tree.java",
           "sha": "fc2af8de2bdf3d24ddf2b1e6db905bd59cbd227c",
           "lastSyncedAt": "2026-12-01T12:30:28.275Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "721",
+      "title": "Accounts Merge",
+      "slug": "accounts-merge",
+      "problemName": "0721-accounts-merge",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/accounts-merge/",
+      "folderPath": "0721-accounts-merge/",
+      "readmePath": "0721-accounts-merge/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0721-accounts-merge.java",
+          "path": "0721-accounts-merge/0721-accounts-merge.java",
+          "sha": "1bc5ff246b7b2f01e7d11f6b02010423ff10387c",
+          "lastSyncedAt": "2026-12-01T12:31:31.336Z"
         }
       ]
     },
