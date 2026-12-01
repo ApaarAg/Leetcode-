@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:43:52.834Z",
+  "updatedAt": "2026-12-01T12:44:29.530Z",
   "problems": [
     {
       "frontendId": "108",
@@ -404,6 +404,26 @@
           "path": "0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.java",
           "sha": "95d94a67af382fe553eb6d6bfba2622c40fe8262",
           "lastSyncedAt": "2026-12-01T12:43:24.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1046",
+      "title": "Last Stone Weight",
+      "slug": "last-stone-weight",
+      "problemName": "1046-last-stone-weight",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight/",
+      "folderPath": "1046-last-stone-weight/",
+      "readmePath": "1046-last-stone-weight/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1046-last-stone-weight.java",
+          "path": "1046-last-stone-weight/1046-last-stone-weight.java",
+          "sha": "840fe11f55736527c2fbcad72be39cbfecc0aebb",
+          "lastSyncedAt": "2026-12-01T12:44:29.530Z"
         }
       ]
     },
