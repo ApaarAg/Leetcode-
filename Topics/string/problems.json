@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T13:21:23.642Z",
+  "updatedAt": "2026-12-01T13:21:40.298Z",
   "problems": [
     {
       "frontendId": "17",
@@ -204,6 +204,26 @@
           "path": "0649-dota2-senate/0649-dota2-senate.java",
           "sha": "2cc6dcbd1640703ddc6e9d3dc84f7ae0aede6068",
           "lastSyncedAt": "2026-12-01T13:03:37.425Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "problemName": "0678-valid-parenthesis-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "folderPath": "0678-valid-parenthesis-string/",
+      "readmePath": "0678-valid-parenthesis-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0678-valid-parenthesis-string.java",
+          "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
+          "sha": "f8d668046d6ca2a9e95268e029d286f0bcb55cd0",
+          "lastSyncedAt": "2026-12-01T13:21:40.298Z"
         }
       ]
     },
