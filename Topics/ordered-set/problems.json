@@ -5,8 +5,28 @@
     "name": "Ordered Set",
     "tagId": "61070"
   },
-  "updatedAt": "2026-12-01T13:00:54.601Z",
+  "updatedAt": "2026-12-01T13:24:10.354Z",
   "problems": [
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "0493-reverse-pairs/",
+      "readmePath": "0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0493-reverse-pairs.java",
+          "path": "0493-reverse-pairs/0493-reverse-pairs.java",
+          "sha": "41d8d0a4cc52516adf95f4bcd84dfa03d1dde752",
+          "lastSyncedAt": "2026-12-01T13:24:10.354Z"
+        }
+      ]
+    },
     {
       "frontendId": "855",
       "title": "Exam Room",
