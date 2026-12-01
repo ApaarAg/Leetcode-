@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T12:45:45.822Z",
+  "updatedAt": "2026-12-01T12:45:59.349Z",
   "problems": [
     {
       "frontendId": "155",
@@ -164,6 +164,26 @@
           "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "aa7a0d8f6644b6dd9ff0e7bd467dce30c3db4858",
           "lastSyncedAt": "2026-12-01T12:28:25.856Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1670",
+      "title": "Design Front Middle Back Queue",
+      "slug": "design-front-middle-back-queue",
+      "problemName": "1670-design-front-middle-back-queue",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-front-middle-back-queue/",
+      "folderPath": "1670-design-front-middle-back-queue/",
+      "readmePath": "1670-design-front-middle-back-queue/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1670-design-front-middle-back-queue.java",
+          "path": "1670-design-front-middle-back-queue/1670-design-front-middle-back-queue.java",
+          "sha": "b4926a14da248d80daa46592f6ce9a9a78495187",
+          "lastSyncedAt": "2026-12-01T12:45:59.349Z"
         }
       ]
     }
