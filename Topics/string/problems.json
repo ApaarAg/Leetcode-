@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T13:21:40.298Z",
+  "updatedAt": "2026-12-01T13:22:21.863Z",
   "problems": [
     {
       "frontendId": "17",
@@ -164,6 +164,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.java",
           "sha": "9e7ccf16793c617ddb6b0757f3b3be98c66145f7",
           "lastSyncedAt": "2026-12-01T12:59:02.782Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "395",
+      "title": "Longest Substring with At Least K Repeating Characters",
+      "slug": "longest-substring-with-at-least-k-repeating-characters",
+      "problemName": "0395-longest-substring-with-at-least-k-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/",
+      "folderPath": "0395-longest-substring-with-at-least-k-repeating-characters/",
+      "readmePath": "0395-longest-substring-with-at-least-k-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0395-longest-substring-with-at-least-k-repeating-characters.java",
+          "path": "0395-longest-substring-with-at-least-k-repeating-characters/0395-longest-substring-with-at-least-k-repeating-characters.java",
+          "sha": "8e9ff771e27c833fdcd67da28629a646221115d5",
+          "lastSyncedAt": "2026-12-01T13:22:21.863Z"
         }
       ]
     },
