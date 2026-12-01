@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T13:23:37.065Z",
+  "updatedAt": "2026-12-01T13:23:46.141Z",
   "problems": [
     {
       "frontendId": "19",
@@ -284,6 +284,26 @@
           "path": "0641-design-circular-deque/0641-design-circular-deque.java",
           "sha": "9427fbb83bb4ae96906bd2d2fda396e14fccef89",
           "lastSyncedAt": "2026-12-01T13:07:15.430Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "707",
+      "title": "Design Linked List",
+      "slug": "design-linked-list",
+      "problemName": "0707-design-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-linked-list/",
+      "folderPath": "0707-design-linked-list/",
+      "readmePath": "0707-design-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0707-design-linked-list.java",
+          "path": "0707-design-linked-list/0707-design-linked-list.java",
+          "sha": "47b1ae1b9fa97e25e55c6bfc97648220d25851b2",
+          "lastSyncedAt": "2026-12-01T13:23:46.141Z"
         }
       ]
     },
