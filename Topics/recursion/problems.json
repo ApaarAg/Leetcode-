@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T13:09:37.448Z",
+  "updatedAt": "2026-12-01T13:09:44.331Z",
   "problems": [
     {
       "frontendId": "21",
@@ -43,7 +43,7 @@
           "filename": "0024-swap-nodes-in-pairs.java",
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
           "sha": "a5206774ed0b5b107a0ab21ebb8f777c74c5b99a",
-          "lastSyncedAt": "2026-12-01T12:48:56.892Z"
+          "lastSyncedAt": "2026-12-01T13:09:44.331Z"
         }
       ]
     },
