@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T12:47:28.929Z",
+  "updatedAt": "2026-12-01T12:49:04.385Z",
   "problems": [
     {
       "frontendId": "78",
@@ -144,6 +144,26 @@
           "path": "0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
           "sha": "0a70232a15b299a117ec636fb2427fa9338bbff0",
           "lastSyncedAt": "2026-12-01T12:40:31.657Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3644",
+      "title": "Maximum K to Sort a Permutation",
+      "slug": "maximum-k-to-sort-a-permutation",
+      "problemName": "3644-maximum-k-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-k-to-sort-a-permutation/",
+      "folderPath": "3644-maximum-k-to-sort-a-permutation/",
+      "readmePath": "3644-maximum-k-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3644-maximum-k-to-sort-a-permutation.java",
+          "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
+          "sha": "4050ab9bb053c5eee8272882a10a3eed6e9c9bdc",
+          "lastSyncedAt": "2026-12-01T12:49:04.385Z"
         }
       ]
     },
