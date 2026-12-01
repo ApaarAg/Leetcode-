@@ -5,8 +5,28 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T12:37:40.870Z",
+  "updatedAt": "2026-12-01T12:39:38.148Z",
   "problems": [
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0155-min-stack.java",
+          "path": "0155-min-stack/0155-min-stack.java",
+          "sha": "59e1bbc8fc7f3c7c150754842302adcc0a360260",
+          "lastSyncedAt": "2026-12-01T12:39:38.148Z"
+        }
+      ]
+    },
     {
       "frontendId": "855",
       "title": "Exam Room",
