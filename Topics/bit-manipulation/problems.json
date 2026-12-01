@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T12:40:00.953Z",
+  "updatedAt": "2026-12-01T12:40:31.657Z",
   "problems": [
     {
       "frontendId": "222",
@@ -84,6 +84,26 @@
           "path": "0698-partition-to-k-equal-sum-subsets/0698-partition-to-k-equal-sum-subsets.java",
           "sha": "5fc2ec19fd6193982d4d30a3664dd9ee757fb10d",
           "lastSyncedAt": "2026-12-01T12:34:04.800Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "779",
+      "title": "K-th Symbol in Grammar",
+      "slug": "k-th-symbol-in-grammar",
+      "problemName": "0779-k-th-symbol-in-grammar",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-th-symbol-in-grammar/",
+      "folderPath": "0779-k-th-symbol-in-grammar/",
+      "readmePath": "0779-k-th-symbol-in-grammar/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0779-k-th-symbol-in-grammar.java",
+          "path": "0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.java",
+          "sha": "0a70232a15b299a117ec636fb2427fa9338bbff0",
+          "lastSyncedAt": "2026-12-01T12:40:31.657Z"
         }
       ]
     },
