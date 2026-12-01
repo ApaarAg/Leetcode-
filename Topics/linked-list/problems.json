@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T13:23:16.759Z",
+  "updatedAt": "2026-12-01T13:23:37.065Z",
   "problems": [
     {
       "frontendId": "19",
@@ -144,6 +144,26 @@
           "path": "0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java",
           "sha": "d10dc654220707d7572f9da1ae513fb15371423a",
           "lastSyncedAt": "2026-12-01T13:20:28.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "problemName": "0138-copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "folderPath": "0138-copy-list-with-random-pointer/",
+      "readmePath": "0138-copy-list-with-random-pointer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0138-copy-list-with-random-pointer.java",
+          "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
+          "sha": "8ecb9658d6bff3f82d67c841534860987303e704",
+          "lastSyncedAt": "2026-12-01T13:23:37.065Z"
         }
       ]
     },
