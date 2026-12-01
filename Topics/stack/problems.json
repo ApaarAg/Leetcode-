@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T12:39:48.514Z",
+  "updatedAt": "2026-12-01T12:41:12.564Z",
   "problems": [
     {
       "frontendId": "150",
@@ -44,6 +44,26 @@
           "path": "0155-min-stack/0155-min-stack.java",
           "sha": "59e1bbc8fc7f3c7c150754842302adcc0a360260",
           "lastSyncedAt": "2026-12-01T12:39:38.148Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "901",
+      "title": "Online Stock Span",
+      "slug": "online-stock-span",
+      "problemName": "0901-online-stock-span",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+      "folderPath": "0901-online-stock-span/",
+      "readmePath": "0901-online-stock-span/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0901-online-stock-span.java",
+          "path": "0901-online-stock-span/0901-online-stock-span.java",
+          "sha": "4423a1e813945323f073438e160aba2bf62a7b0f",
+          "lastSyncedAt": "2026-12-01T12:41:12.564Z"
         }
       ]
     }
