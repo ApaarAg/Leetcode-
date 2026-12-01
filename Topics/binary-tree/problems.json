@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T12:47:56.887Z",
+  "updatedAt": "2026-12-01T12:48:11.634Z",
   "problems": [
     {
       "frontendId": "98",
@@ -144,6 +144,26 @@
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.java",
           "sha": "38073b9bc59fc7f162f8fe433af487ce95a3fe5b",
           "lastSyncedAt": "2026-12-01T12:31:02.395Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "226",
+      "title": "Invert Binary Tree",
+      "slug": "invert-binary-tree",
+      "problemName": "0226-invert-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/",
+      "folderPath": "0226-invert-binary-tree/",
+      "readmePath": "0226-invert-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0226-invert-binary-tree.java",
+          "path": "0226-invert-binary-tree/0226-invert-binary-tree.java",
+          "sha": "368de91afd8553adb57aabcc8f2ac5ba81d10717",
+          "lastSyncedAt": "2026-12-01T12:48:11.634Z"
         }
       ]
     },
