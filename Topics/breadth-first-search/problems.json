@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T13:17:06.282Z",
+  "updatedAt": "2026-12-01T13:17:20.813Z",
   "problems": [
     {
       "frontendId": "100",
@@ -264,6 +264,26 @@
           "path": "0542-01-matrix/0542-01-matrix.java",
           "sha": "f0c4fc2dcafd4ee8fa129a06a2b71d2bc799f94a",
           "lastSyncedAt": "2026-12-01T13:07:03.585Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "547",
+      "title": "Number of Provinces",
+      "slug": "number-of-provinces",
+      "problemName": "0547-number-of-provinces",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-provinces/",
+      "folderPath": "0547-number-of-provinces/",
+      "readmePath": "0547-number-of-provinces/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0547-number-of-provinces.java",
+          "path": "0547-number-of-provinces/0547-number-of-provinces.java",
+          "sha": "c4488a8b891e7849ca79cebbacd382b37f404df6",
+          "lastSyncedAt": "2026-12-01T13:17:20.813Z"
         }
       ]
     },
