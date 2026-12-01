@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T12:31:31.336Z",
+  "updatedAt": "2026-12-01T12:31:55.199Z",
   "problems": [
     {
       "frontendId": "98",
@@ -104,6 +104,26 @@
           "path": "0721-accounts-merge/0721-accounts-merge.java",
           "sha": "1bc5ff246b7b2f01e7d11f6b02010423ff10387c",
           "lastSyncedAt": "2026-12-01T12:31:31.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "802",
+      "title": "Find Eventual Safe States",
+      "slug": "find-eventual-safe-states",
+      "problemName": "0802-find-eventual-safe-states",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
+      "folderPath": "0802-find-eventual-safe-states/",
+      "readmePath": "0802-find-eventual-safe-states/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0802-find-eventual-safe-states.java",
+          "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.java",
+          "sha": "cea9efb4c8c03a99cc70d89b6474a8a0758ec85d",
+          "lastSyncedAt": "2026-12-01T12:31:55.199Z"
         }
       ]
     },
