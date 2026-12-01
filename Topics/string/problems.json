@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T13:14:11.321Z",
+  "updatedAt": "2026-12-01T13:14:39.302Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "0022-generate-parentheses/0022-generate-parentheses.java",
           "sha": "da2a2742c5b97d828ba1fcf3d1a097f59c3176d2",
           "lastSyncedAt": "2026-12-01T13:08:22.576Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "problemName": "0079-word-search",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+      "folderPath": "0079-word-search/",
+      "readmePath": "0079-word-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0079-word-search.java",
+          "path": "0079-word-search/0079-word-search.java",
+          "sha": "d0fdd14f396ecf3610aeb5cbb6d11b3ef1a5421f",
+          "lastSyncedAt": "2026-12-01T13:14:39.302Z"
         }
       ]
     },
