@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:06:16.767Z",
+  "updatedAt": "2026-12-01T13:06:21.750Z",
   "problems": [
     {
       "frontendId": "78",
@@ -623,7 +623,7 @@
           "filename": "1091-shortest-path-in-binary-matrix.java",
           "path": "1091-shortest-path-in-binary-matrix/1091-shortest-path-in-binary-matrix.java",
           "sha": "c2d7ad7885007c60028aeb4d584a592b8373f2b9",
-          "lastSyncedAt": "2026-12-01T12:44:38.542Z"
+          "lastSyncedAt": "2026-12-01T13:06:21.750Z"
         }
       ]
     },
