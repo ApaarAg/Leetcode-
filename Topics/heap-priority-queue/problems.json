@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T12:43:52.834Z",
+  "updatedAt": "2026-12-01T12:44:08.083Z",
   "problems": [
     {
       "frontendId": "215",
@@ -104,6 +104,26 @@
           "path": "0621-task-scheduler/0621-task-scheduler.java",
           "sha": "801c396df61d0c98d4d13eed48f784dc968a9123",
           "lastSyncedAt": "2026-12-01T12:42:42.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "703",
+      "title": "Kth Largest Element in a Stream",
+      "slug": "kth-largest-element-in-a-stream",
+      "problemName": "0703-kth-largest-element-in-a-stream",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+      "folderPath": "0703-kth-largest-element-in-a-stream/",
+      "readmePath": "0703-kth-largest-element-in-a-stream/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0703-kth-largest-element-in-a-stream.java",
+          "path": "0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.java",
+          "sha": "98d03199e604a807d77ce673ff86494345fef0e8",
+          "lastSyncedAt": "2026-12-01T12:44:08.083Z"
         }
       ]
     },
