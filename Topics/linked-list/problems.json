@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T13:20:06.365Z",
+  "updatedAt": "2026-12-01T13:20:28.190Z",
   "problems": [
     {
       "frontendId": "21",
@@ -64,6 +64,26 @@
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
           "sha": "a5206774ed0b5b107a0ab21ebb8f777c74c5b99a",
           "lastSyncedAt": "2026-12-01T13:09:44.331Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "92",
+      "title": "Reverse Linked List II",
+      "slug": "reverse-linked-list-ii",
+      "problemName": "0092-reverse-linked-list-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/",
+      "folderPath": "0092-reverse-linked-list-ii/",
+      "readmePath": "0092-reverse-linked-list-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0092-reverse-linked-list-ii.java",
+          "path": "0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java",
+          "sha": "d10dc654220707d7572f9da1ae513fb15371423a",
+          "lastSyncedAt": "2026-12-01T13:20:28.190Z"
         }
       ]
     },
