@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dijkstra",
+    "name": "Dijkstra's Algorithm",
+    "tagId": "71093"
+  },
+  "updatedAt": "2026-12-01T12:37:05.535Z",
+  "problems": [
+    {
+      "frontendId": "778",
+      "title": "Swim in Rising Water",
+      "slug": "swim-in-rising-water",
+      "problemName": "0778-swim-in-rising-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/",
+      "folderPath": "0778-swim-in-rising-water/",
+      "readmePath": "0778-swim-in-rising-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0778-swim-in-rising-water.java",
+          "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
+          "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
+          "lastSyncedAt": "2026-12-01T12:37:05.535Z"
+        }
+      ]
+    }
+  ]
+}
