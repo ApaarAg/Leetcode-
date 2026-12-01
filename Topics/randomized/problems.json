@@ -5,8 +5,28 @@
     "name": "Randomized",
     "tagId": "61075"
   },
-  "updatedAt": "2026-12-01T13:23:54.225Z",
+  "updatedAt": "2026-12-01T13:24:53.709Z",
   "problems": [
+    {
+      "frontendId": "380",
+      "title": "Insert Delete GetRandom O(1)",
+      "slug": "insert-delete-getrandom-o1",
+      "problemName": "0380-insert-delete-getrandom-o1",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+      "folderPath": "0380-insert-delete-getrandom-o1/",
+      "readmePath": "0380-insert-delete-getrandom-o1/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0380-insert-delete-getrandom-o1.java",
+          "path": "0380-insert-delete-getrandom-o1/0380-insert-delete-getrandom-o1.java",
+          "sha": "c9cbfd7fe86da39a6d7b533e428a67b8dff4f46f",
+          "lastSyncedAt": "2026-12-01T13:24:53.709Z"
+        }
+      ]
+    },
     {
       "frontendId": "382",
       "title": "Linked List Random Node",
