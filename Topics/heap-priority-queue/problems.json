@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-01T12:37:05.535Z",
+  "updatedAt": "2026-12-01T12:37:40.870Z",
   "problems": [
     {
       "frontendId": "778",
@@ -24,6 +24,26 @@
           "path": "0778-swim-in-rising-water/0778-swim-in-rising-water.java",
           "sha": "41af6d3519b3e06296aa1e5ba430c600eb355e46",
           "lastSyncedAt": "2026-12-01T12:37:05.535Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "855",
+      "title": "Exam Room",
+      "slug": "exam-room",
+      "problemName": "0855-exam-room",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/exam-room/",
+      "folderPath": "0855-exam-room/",
+      "readmePath": "0855-exam-room/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0855-exam-room.java",
+          "path": "0855-exam-room/0855-exam-room.java",
+          "sha": "22733aabda4f7347b13cb77a2d53eed272d922a2",
+          "lastSyncedAt": "2026-12-01T12:37:40.870Z"
         }
       ]
     }
