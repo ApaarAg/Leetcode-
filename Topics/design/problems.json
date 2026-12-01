@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T13:08:06.525Z",
+  "updatedAt": "2026-12-01T13:23:46.141Z",
   "problems": [
     {
       "frontendId": "155",
@@ -124,6 +124,26 @@
           "path": "0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.java",
           "sha": "98d03199e604a807d77ce673ff86494345fef0e8",
           "lastSyncedAt": "2026-12-01T13:05:56.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "707",
+      "title": "Design Linked List",
+      "slug": "design-linked-list",
+      "problemName": "0707-design-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-linked-list/",
+      "folderPath": "0707-design-linked-list/",
+      "readmePath": "0707-design-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0707-design-linked-list.java",
+          "path": "0707-design-linked-list/0707-design-linked-list.java",
+          "sha": "47b1ae1b9fa97e25e55c6bfc97648220d25851b2",
+          "lastSyncedAt": "2026-12-01T13:23:46.141Z"
         }
       ]
     },
