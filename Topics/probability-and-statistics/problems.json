@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "probability-and-statistics",
+    "name": "Probability and Statistics",
+    "tagId": "61079"
+  },
+  "updatedAt": "2026-12-01T12:35:39.889Z",
+  "problems": [
+    {
+      "frontendId": "808",
+      "title": "Soup Servings",
+      "slug": "soup-servings",
+      "problemName": "0808-soup-servings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/soup-servings/",
+      "folderPath": "0808-soup-servings/",
+      "readmePath": "0808-soup-servings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0808-soup-servings.java",
+          "path": "0808-soup-servings/0808-soup-servings.java",
+          "sha": "e1db7998140bbabe3f3a30e128870ad3baee4116",
+          "lastSyncedAt": "2026-12-01T12:35:39.889Z"
+        }
+      ]
+    }
+  ]
+}
