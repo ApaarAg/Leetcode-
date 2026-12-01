@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T12:46:38.493Z",
+  "updatedAt": "2026-12-01T12:46:49.825Z",
   "problems": [
     {
       "frontendId": "155",
@@ -64,6 +64,26 @@
           "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.java",
           "sha": "196852078c7229448600221ae77b2d26cba0c8bf",
           "lastSyncedAt": "2026-12-01T12:42:15.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "622",
+      "title": "Design Circular Queue",
+      "slug": "design-circular-queue",
+      "problemName": "0622-design-circular-queue",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-circular-queue/",
+      "folderPath": "0622-design-circular-queue/",
+      "readmePath": "0622-design-circular-queue/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0622-design-circular-queue.java",
+          "path": "0622-design-circular-queue/0622-design-circular-queue.java",
+          "sha": "1a0419a8af0cc1a72ad0195323d80eeb9a7b8155",
+          "lastSyncedAt": "2026-12-01T12:46:49.825Z"
         }
       ]
     },
