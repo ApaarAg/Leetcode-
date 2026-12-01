@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T13:11:39.246Z",
+  "updatedAt": "2026-12-01T13:14:00.390Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.java",
           "sha": "4fa69ec84b22d9c7eb693a0439ee2969303e453c",
           "lastSyncedAt": "2026-12-01T12:58:35.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "377",
+      "title": "Combination Sum IV",
+      "slug": "combination-sum-iv",
+      "problemName": "0377-combination-sum-iv",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum-iv/",
+      "folderPath": "0377-combination-sum-iv/",
+      "readmePath": "0377-combination-sum-iv/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0377-combination-sum-iv.java",
+          "path": "0377-combination-sum-iv/0377-combination-sum-iv.java",
+          "sha": "3184b7e7eb39020e245fcc4cc39816a7cb708929",
+          "lastSyncedAt": "2026-12-01T13:14:00.390Z"
         }
       ]
     },
