@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T12:38:59.331Z",
+  "updatedAt": "2026-12-01T12:39:10.348Z",
   "problems": [
     {
       "frontendId": "108",
@@ -364,6 +364,26 @@
           "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
           "sha": "fd3e8e6a76cf552b1340e7697de05ab7638d0752",
           "lastSyncedAt": "2026-12-01T12:38:21.787Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3841",
+      "title": "Palindromic Path Queries in a Tree",
+      "slug": "palindromic-path-queries-in-a-tree",
+      "problemName": "3841-palindromic-path-queries-in-a-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-path-queries-in-a-tree/",
+      "folderPath": "3841-palindromic-path-queries-in-a-tree/",
+      "readmePath": "3841-palindromic-path-queries-in-a-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3841-palindromic-path-queries-in-a-tree.java",
+          "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
+          "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
+          "lastSyncedAt": "2026-12-01T12:39:10.348Z"
         }
       ]
     },
