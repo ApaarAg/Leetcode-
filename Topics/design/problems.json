@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T12:46:49.825Z",
+  "updatedAt": "2026-12-01T12:54:11.992Z",
   "problems": [
     {
       "frontendId": "155",
@@ -203,7 +203,7 @@
           "filename": "1357-apply-discount-every-n-orders.java",
           "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "aa7a0d8f6644b6dd9ff0e7bd467dce30c3db4858",
-          "lastSyncedAt": "2026-12-01T12:28:25.856Z"
+          "lastSyncedAt": "2026-12-01T12:54:11.992Z"
         }
       ]
     },
