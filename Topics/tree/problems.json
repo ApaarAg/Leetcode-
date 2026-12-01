@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T12:28:40.715Z",
+  "updatedAt": "2026-12-01T12:28:57.486Z",
   "problems": [
     {
       "frontendId": "102",
@@ -44,6 +44,26 @@
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "25b4abe3c8991d83267a07397479658897cd3d11",
           "lastSyncedAt": "2026-12-01T12:28:04.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "450",
+      "title": "Delete Node in a BST",
+      "slug": "delete-node-in-a-bst",
+      "problemName": "0450-delete-node-in-a-bst",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-bst/",
+      "folderPath": "0450-delete-node-in-a-bst/",
+      "readmePath": "0450-delete-node-in-a-bst/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0450-delete-node-in-a-bst.java",
+          "path": "0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.java",
+          "sha": "9c726de38dc7d253d3b431fb0f7ea3195dfeadeb",
+          "lastSyncedAt": "2026-12-01T12:28:57.486Z"
         }
       ]
     }
