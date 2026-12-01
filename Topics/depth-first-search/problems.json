@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T12:32:49.518Z",
+  "updatedAt": "2026-12-01T12:33:07.361Z",
   "problems": [
     {
       "frontendId": "98",
@@ -24,6 +24,26 @@
           "path": "0098-validate-binary-search-tree/0098-validate-binary-search-tree.java",
           "sha": "deb768db7eb2b6daaa66b0193aa599897cce7bef",
           "lastSyncedAt": "2026-12-01T12:30:13.040Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "problemName": "0101-symmetric-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+      "folderPath": "0101-symmetric-tree/",
+      "readmePath": "0101-symmetric-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0101-symmetric-tree.java",
+          "path": "0101-symmetric-tree/0101-symmetric-tree.java",
+          "sha": "749fbb9405aadfdc4f504c35cbb007a3070f0cf3",
+          "lastSyncedAt": "2026-12-01T12:33:07.361Z"
         }
       ]
     },
