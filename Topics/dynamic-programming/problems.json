@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T13:21:40.298Z",
+  "updatedAt": "2026-12-01T13:22:01.446Z",
   "problems": [
     {
       "frontendId": "22",
@@ -364,6 +364,26 @@
           "path": "0808-soup-servings/0808-soup-servings.java",
           "sha": "e1db7998140bbabe3f3a30e128870ad3baee4116",
           "lastSyncedAt": "2026-12-01T12:59:21.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "837",
+      "title": "New 21 Game",
+      "slug": "new-21-game",
+      "problemName": "0837-new-21-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/new-21-game/",
+      "folderPath": "0837-new-21-game/",
+      "readmePath": "0837-new-21-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0837-new-21-game.java",
+          "path": "0837-new-21-game/0837-new-21-game.java",
+          "sha": "47edfe64101d807354dbecd450325e61fdadf4d1",
+          "lastSyncedAt": "2026-12-01T13:22:01.446Z"
         }
       ]
     },
