@@ -5,8 +5,28 @@
     "name": "Data Stream",
     "tagId": "61063"
   },
-  "updatedAt": "2026-12-01T12:41:12.564Z",
+  "updatedAt": "2026-12-01T12:42:15.382Z",
   "problems": [
+    {
+      "frontendId": "295",
+      "title": "Find Median from Data Stream",
+      "slug": "find-median-from-data-stream",
+      "problemName": "0295-find-median-from-data-stream",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
+      "folderPath": "0295-find-median-from-data-stream/",
+      "readmePath": "0295-find-median-from-data-stream/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0295-find-median-from-data-stream.java",
+          "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.java",
+          "sha": "196852078c7229448600221ae77b2d26cba0c8bf",
+          "lastSyncedAt": "2026-12-01T12:42:15.382Z"
+        }
+      ]
+    },
     {
       "frontendId": "901",
       "title": "Online Stock Span",
