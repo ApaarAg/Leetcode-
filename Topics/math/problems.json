@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T12:40:42.512Z",
+  "updatedAt": "2026-12-01T12:40:52.233Z",
   "problems": [
     {
       "frontendId": "50",
@@ -64,6 +64,26 @@
           "path": "0258-add-digits/0258-add-digits.java",
           "sha": "daf6e6b9036c204c3b7adde63648e85ae0cb756b",
           "lastSyncedAt": "2026-12-01T12:35:52.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "problemName": "0326-power-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-three/",
+      "folderPath": "0326-power-of-three/",
+      "readmePath": "0326-power-of-three/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0326-power-of-three.java",
+          "path": "0326-power-of-three/0326-power-of-three.java",
+          "sha": "5ad0b96ca0f316bd96fc88fcfe960c4b65b71fed",
+          "lastSyncedAt": "2026-12-01T12:40:52.233Z"
         }
       ]
     },
