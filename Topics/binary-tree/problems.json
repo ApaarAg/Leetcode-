@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T12:55:42.651Z",
+  "updatedAt": "2026-12-01T12:55:50.874Z",
   "problems": [
     {
       "frontendId": "98",
@@ -243,7 +243,7 @@
           "filename": "0404-sum-of-left-leaves.java",
           "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
           "sha": "5178edcdb305756896c766e29c94f68fec08c802",
-          "lastSyncedAt": "2026-12-01T12:30:51.080Z"
+          "lastSyncedAt": "2026-12-01T12:55:50.874Z"
         }
       ]
     },
