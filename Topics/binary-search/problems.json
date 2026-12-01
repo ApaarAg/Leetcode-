@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T13:01:04.151Z",
+  "updatedAt": "2026-12-01T13:11:26.908Z",
   "problems": [
     {
       "frontendId": "167",
@@ -144,6 +144,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "52fcff6ae99a6a4d98841ccee846fe988acfd83e",
           "lastSyncedAt": "2026-12-01T12:59:10.570Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "2089-find-target-indices-after-sorting-array/",
+      "readmePath": "2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2089-find-target-indices-after-sorting-array.java",
+          "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
+          "sha": "0f1f48c42d31bbceff6ab78bdc1a0c9a06d21e4c",
+          "lastSyncedAt": "2026-12-01T13:11:26.908Z"
         }
       ]
     }
