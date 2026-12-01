@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T13:00:22.291Z",
+  "updatedAt": "2026-12-01T13:02:10.151Z",
   "problems": [
     {
       "frontendId": "98",
@@ -383,7 +383,7 @@
           "filename": "3841-palindromic-path-queries-in-a-tree.java",
           "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
           "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
-          "lastSyncedAt": "2026-12-01T12:39:10.348Z"
+          "lastSyncedAt": "2026-12-01T13:02:10.151Z"
         }
       ]
     }
