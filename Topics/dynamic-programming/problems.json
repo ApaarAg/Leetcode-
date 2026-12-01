@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T12:34:26.529Z",
+  "updatedAt": "2026-12-01T12:34:40.298Z",
   "problems": [
+    {
+      "frontendId": "368",
+      "title": "Largest Divisible Subset",
+      "slug": "largest-divisible-subset",
+      "problemName": "0368-largest-divisible-subset",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-divisible-subset/",
+      "folderPath": "0368-largest-divisible-subset/",
+      "readmePath": "0368-largest-divisible-subset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0368-largest-divisible-subset.java",
+          "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.java",
+          "sha": "4fa69ec84b22d9c7eb693a0439ee2969303e453c",
+          "lastSyncedAt": "2026-12-01T12:34:40.298Z"
+        }
+      ]
+    },
     {
       "frontendId": "473",
       "title": "Matchsticks to Square",
