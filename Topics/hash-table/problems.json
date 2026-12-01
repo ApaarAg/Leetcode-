@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T13:14:54.870Z",
+  "updatedAt": "2026-12-01T13:15:12.118Z",
   "problems": [
+    {
+      "frontendId": "17",
+      "title": "Letter Combinations of a Phone Number",
+      "slug": "letter-combinations-of-a-phone-number",
+      "problemName": "0017-letter-combinations-of-a-phone-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+      "folderPath": "0017-letter-combinations-of-a-phone-number/",
+      "readmePath": "0017-letter-combinations-of-a-phone-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0017-letter-combinations-of-a-phone-number.java",
+          "path": "0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.java",
+          "sha": "303d9f33d3cb3350d7752fe4333a5e037b093761",
+          "lastSyncedAt": "2026-12-01T13:15:12.118Z"
+        }
+      ]
+    },
     {
       "frontendId": "219",
       "title": "Contains Duplicate II",
