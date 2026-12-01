@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T12:38:59.331Z",
+  "updatedAt": "2026-12-01T12:40:00.953Z",
   "problems": [
     {
       "frontendId": "212",
@@ -64,6 +64,26 @@
           "path": "1337-the-k-weakest-rows-in-a-matrix/1337-the-k-weakest-rows-in-a-matrix.java",
           "sha": "695de2385d326d21b9629aad15a1cec6d3500cb2",
           "lastSyncedAt": "2026-12-01T12:37:54.404Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3882-minimum-xor-path-in-a-grid.java",
+          "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
+          "sha": "6f67ad554fb3b7d028fe0f4e07618c4c920ef444",
+          "lastSyncedAt": "2026-12-01T12:40:00.953Z"
         }
       ]
     },
