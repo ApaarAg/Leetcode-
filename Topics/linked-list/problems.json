@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T13:23:54.225Z",
+  "updatedAt": "2026-12-01T13:25:36.273Z",
   "problems": [
     {
       "frontendId": "19",
@@ -264,6 +264,26 @@
           "path": "0382-linked-list-random-node/0382-linked-list-random-node.java",
           "sha": "c5074e55cea73a6498a9f4ca329cb09ba1dd081d",
           "lastSyncedAt": "2026-12-01T13:23:54.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "445",
+      "title": "Add Two Numbers II",
+      "slug": "add-two-numbers-ii",
+      "problemName": "0445-add-two-numbers-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers-ii/",
+      "folderPath": "0445-add-two-numbers-ii/",
+      "readmePath": "0445-add-two-numbers-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0445-add-two-numbers-ii.java",
+          "path": "0445-add-two-numbers-ii/0445-add-two-numbers-ii.java",
+          "sha": "5b90fb16916f96b1d6150889c28fddd0452e0faf",
+          "lastSyncedAt": "2026-12-01T13:25:36.273Z"
         }
       ]
     },
