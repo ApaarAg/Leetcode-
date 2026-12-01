@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T12:48:36.415Z",
+  "updatedAt": "2026-12-01T12:53:57.784Z",
   "problems": [
     {
       "frontendId": "98",
@@ -123,7 +123,7 @@
           "filename": "0108-convert-sorted-array-to-binary-search-tree.java",
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "25b4abe3c8991d83267a07397479658897cd3d11",
-          "lastSyncedAt": "2026-12-01T12:28:04.734Z"
+          "lastSyncedAt": "2026-12-01T12:53:57.784Z"
         }
       ]
     },
