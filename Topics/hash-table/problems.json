@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T12:42:42.734Z",
+  "updatedAt": "2026-12-01T12:43:04.037Z",
   "problems": [
     {
       "frontendId": "219",
@@ -64,6 +64,26 @@
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java",
           "sha": "8615accd101d505f547d9053d8dae2cbb65023ed",
           "lastSyncedAt": "2026-12-01T12:29:38.092Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0451-sort-characters-by-frequency.java",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.java",
+          "sha": "e3b16ffcb03cdc44e39d01404e2dc3e0b5cd4821",
+          "lastSyncedAt": "2026-12-01T12:43:04.037Z"
         }
       ]
     },
