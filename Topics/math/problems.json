@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T13:11:39.246Z",
+  "updatedAt": "2026-12-01T13:13:13.894Z",
   "problems": [
     {
       "frontendId": "50",
@@ -324,6 +324,26 @@
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "sha": "2e3aaa67fba948d146fab0d5b88661bd3f86573a",
           "lastSyncedAt": "2026-12-01T13:11:39.246Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1823",
+      "title": "Find the Winner of the Circular Game",
+      "slug": "find-the-winner-of-the-circular-game",
+      "problemName": "1823-find-the-winner-of-the-circular-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-winner-of-the-circular-game/",
+      "folderPath": "1823-find-the-winner-of-the-circular-game/",
+      "readmePath": "1823-find-the-winner-of-the-circular-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1823-find-the-winner-of-the-circular-game.java",
+          "path": "1823-find-the-winner-of-the-circular-game/1823-find-the-winner-of-the-circular-game.java",
+          "sha": "da9f197442f63fcd105ceb809490914c2300ba6a",
+          "lastSyncedAt": "2026-12-01T13:13:13.894Z"
         }
       ]
     },
